@@ -5,7 +5,14 @@
     <link>https://devtoolrank.com/</link>
     <atom:link href='https://devtoolrank.com/feed.xml' rel='self' type='application/rss+xml' xmlns:atom='http://www.w3.org/2005/Atom'/>
     <description>Ranked and reviewed tools for developers who ship</description>
-    <lastBuildDate>Sat, 28 Nov 2026 06:20:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:06:47 +0000</lastBuildDate>
+    <item>
+      <title>LangChain vs LlamaIndex vs Vercel AI SDK: Best AI Framework in 2026</title>
+      <link>https://devtoolrank.com/comparison/langchain-vs-llamaindex-vs-vercel-ai-sdk-best-ai-framework</link>
+      <guid isPermaLink='true'>https://devtoolrank.com/comparison/langchain-vs-llamaindex-vs-vercel-ai-sdk-best-ai-framework</guid>
+      <description>We compare LangChain, LlamaIndex, and Vercel AI SDK on agents, RAG, streaming, pricing, and learning curve to find the best AI framework for your stack.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Sentry Review 2026: Complete Guide to Error Tracking for Your Apps</title>
       <link>https://devtoolrank.com/review/sentry-review-2026-complete-guide-error-tracking-apps</link>
@@ -432,13 +439,6 @@
       <guid isPermaLink='true'>https://devtoolrank.com/best_of/7-best-state-management-libraries-react</guid>
       <description></description>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>LangChain vs LlamaIndex vs Vercel AI SDK: The 2026 AI Framework Showdown</title>
-      <link>https://devtoolrank.com/comparison/langchain-vs-llamaindex-vs-vercel-ai-sdk-best-ai-framework</link>
-      <guid isPermaLink='true'>https://devtoolrank.com/comparison/langchain-vs-llamaindex-vs-vercel-ai-sdk-best-ai-framework</guid>
-      <description>We pit LangChain vs LlamaIndex vs Vercel AI SDK across features, pricing, and real-world usability to find the best AI framework for your stack.</description>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How to Deploy a Serverless App with Cloudflare Workers and R2</title>
