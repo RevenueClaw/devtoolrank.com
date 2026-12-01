@@ -124,6 +124,40 @@
     <a href="https://devtoolrank.com/#deals" class="cta-btn">Compare Prices →</a>
 </div>
             <p><em>When you buy through links on our site, we may earn a commission.</em></p>
+<div class="rc-calc" id="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes" style="border:1px solid #e2e8f0;border-radius:10px;padding:18px 20px;margin:24px 0;max-width:520px;background:#f8fafc">
+<h3 style="margin-top:0">Monthly Bill Estimator</h3>
+<style>
+ #rcalc-comparison-playwright-vs-cypress-vs-selenium-bes label{display:block;font-size:.88em;margin:10px 0 3px;color:#334155}
+ #rcalc-comparison-playwright-vs-cypress-vs-selenium-bes input{width:130px;padding:7px 9px;border:1px solid #cbd5e1;border-radius:6px;font-size:1em}
+ #rcalc-comparison-playwright-vs-cypress-vs-selenium-bes .rc-calc-out{margin-top:12px;padding:12px;border-radius:8px;background:#fff;border:1px dashed #cbd5e1}
+</style>
+<label for="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-runs">Automation runs per month</label>
+<input type="number" id="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-runs" min="0" step="1" inputmode="numeric">
+<label for="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-tasks">Tasks per run</label>
+<input type="number" id="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-tasks" min="0" step="1" inputmode="numeric">
+<label for="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-quota">Included tasks per month (quota)</label>
+<input type="number" id="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-quota" min="0" step="1" inputmode="numeric">
+<label for="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-overage">Overage price per task ($)</label>
+<input type="number" id="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-overage" min="0" step="0.001" inputmode="decimal">
+<button type="button" id="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-btn" style="display:block;margin-top:12px;padding:8px 16px;border:0;border-radius:6px;background:#2563eb;color:#fff;font-size:1em;cursor:pointer">Estimate</button>
+<div class="rc-calc-out" id="rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-out" aria-live="polite">Enter your usage, then Estimate.</div>
+
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var rn=$('rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-runs'),tk=$('rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-tasks'),q=$('rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-quota'),ov=$('rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-overage'),o=$('rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-out'),b=$('rcalc-comparison-playwright-vs-cypress-vs-selenium-bes-btn');
+function money(n){return '$'+n.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function calc(){
+var R=parseFloat(rn.value),T=parseFloat(tk.value),Q=parseFloat(q.value),P=parseFloat(ov.value);
+if(!(R>=0)||!(T>=0)||!(Q>=0)||!(P>=0)){o.textContent='Fill in runs, tasks, quota and overage price.';return}
+var total=R*T,paid=Math.max(0,total-Q),bill=paid*P;
+o.innerHTML='Estimated tasks/mo: <strong>'+Math.round(total)+'</strong><br>Over quota: <strong>'+Math.round(paid)+'</strong> tasks<br>Estimated monthly bill: <strong>'+money(bill)+'</strong><br><small>Overage only — excludes the plan base price.</small>';
+}
+if(b){b.addEventListener('click',calc)}
+[rn,tk,q,ov].forEach(function(x){x.addEventListener('input',calc)});
+})();
+</script>
+</div>
 <h2 id="playwright-vs-cypress-vs-selenium-best-browser-automation-in-2026">Playwright vs Cypress vs Selenium: Best Browser Automation in 2026</h2>
 <p>Testing slots into a wider tooling budget — see our <a href="/best_of/10-best-developer-tools-indie-hackers/" rel="nofollow sponsored">10 best developer tools for indie hackers</a> for where testing fits.</p>
 <p>Three tools have dominated end-to-end testing for years, and somehow the argument never ends. Selenium has been around since 2004. Cypress showed up in 2015 and made browser testing feel less like punishment. Playwright launched in 2020 and has been eating into both of their lunch ever since.</p>
