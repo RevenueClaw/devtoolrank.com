@@ -1,0 +1,56 @@
+{
+ "feed_version": "1.0",
+ "site": "devtoolrank.com",
+ "generated_at": "2026-12-01T10:18:49Z",
+ "disclosure": "As an Amazon Associate and participant in other affiliate programs we earn from qualifying links.",
+ "deals": [
+  {
+   "rank": 1,
+   "title": "GitHub Copilot",
+   "url": "https://devtoolrank.com/go/github",
+   "monetized": false,
+   "network": null,
+   "why": "The Baseline Everyone Compares Against GitHub Copilot is still the default choice for most developer"
+  },
+  {
+   "rank": 2,
+   "title": "Cursor",
+   "url": "https://devtoolrank.com/go/cursor",
+   "monetized": false,
+   "network": null,
+   "why": "The One That Made Everyone Nervous Cursor is what happens when you take VS Code, rip out the parts t"
+  },
+  {
+   "rank": 3,
+   "title": "Windsurf",
+   "url": "https://devtoolrank.com/go/windsurf",
+   "monetized": false,
+   "network": null,
+   "why": "The Fastest Completions in the Game Windsurf \u2014 formerly Codeium \u2014 got a massive boost when OpenAI in"
+  },
+  {
+   "rank": 4,
+   "title": "Tabnine",
+   "url": "https://devtoolrank.com/go/tabnine",
+   "monetized": false,
+   "network": null,
+   "why": "The Privacy-First Option Tabnine has carved out a specific niche: enterprise and government teams th"
+  },
+  {
+   "rank": 5,
+   "title": "Amazon Q Developer",
+   "url": "https://devtoolrank.com/go/amazon",
+   "monetized": true,
+   "network": "impact+aj",
+   "why": "The AWS Power Play Amazon Q Developer (formerly CodeWhisperer) has gotten significantly better since"
+  },
+  {
+   "rank": 6,
+   "title": "GitHub Actions \u2014 best overall for most solo developers",
+   "url": "https://devtoolrank.com/go/github",
+   "monetized": true,
+   "network": "impact+aj",
+   "why": "If your code already lives on GitHub, this is the path of least resistance, and it's not particularl"
+  }
+ ]
+}
