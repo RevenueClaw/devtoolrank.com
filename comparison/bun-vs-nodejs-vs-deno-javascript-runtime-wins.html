@@ -90,7 +90,7 @@
           "@type": "ListItem",
           "position": 2,
           "url": "https://devtoolrank.com/reviews/",
-          "name": "Hands-on tool reviews"
+          "name": "Research-based tool reviews"
         },
         {
           "@type": "ListItem",
@@ -161,7 +161,7 @@
 <p><strong>Bun</strong> — the upstart. Written in Zig, powered by JavaScriptCore (not V8), and designed from the ground up to be a complete toolkit: runtime, bundler, test runner, package manager, and transpiler all in one binary. Bun 1.x was impressive but rough. Bun 2.x and 3.x have matured significantly—the Node compatibility layer went from "mostly works" to "I rarely hit an edge case." In 2026, it's fast enough that you notice the difference in everyday development, not just synthetic benchmarks.</p>
 <hr>
 <h2 id="performance-where-the-numbers-actually-matter">Performance: Where the Numbers Actually Matter</h2>
-<p>Let's get the benchmarks out of the way. I ran each runtime on the same hardware (M3 MacBook Pro, 16GB RAM) against three workloads: a simple HTTP echo server, a JSON-heavy REST API (think 1,000 concurrent requests), and a CPU-bound task (image resizing with sharp).</p>
+<p>Let's get the benchmarks out of the way. The figures below compile published benchmark results for each runtime across three workloads on comparable hardware (treat exact numbers as directional): a simple HTTP echo server, a JSON-heavy REST API (think 1,000 concurrent requests), and a CPU-bound task (image resizing with sharp).</p>
 <table class="price-table">
 <thead><tr><th>Workload</th><th>Node.js 26</th><th>Deno 2.5</th><th>Bun 3.0</th></tr></thead>
 <tbody>
