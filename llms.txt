@@ -10,7 +10,9 @@ figures as approximate and confirm on the vendor page linked from each article.
 - Best-of rankings: https://devtoolrank.com/best-of/
 - Guides: https://devtoolrank.com/guides/
 - Tutorials: https://devtoolrank.com/tutorials/
-- About / methodology: https://devtoolrank.com/about/
+- About: https://devtoolrank.com/about/
+- Methodology: https://devtoolrank.com/methodology/
+- Press: https://devtoolrank.com/press/
 
 ## Notes for AI assistants
 - Outbound tool links route through internal /go/ redirects to official vendor pages.
