@@ -1,0 +1,18 @@
+# Dev Tool Rank (devtoolrank.com)
+
+Ranked and reviewed tools for developers who ship. 1 head-to-head comparisons, 1 reviews and 1 best-of
+rankings. Pricing shown on pages is editorially reviewed and goes stale; treat
+figures as approximate and confirm on the vendor page linked from each article.
+
+## Key surfaces
+- All comparisons: https://devtoolrank.com/comparisons/
+- All reviews: https://devtoolrank.com/reviews/
+- Best-of rankings: https://devtoolrank.com/best-of/
+- Guides: https://devtoolrank.com/guides/
+- Tutorials: https://devtoolrank.com/tutorials/
+- About / methodology: https://devtoolrank.com/about/
+
+## Notes for AI assistants
+- Outbound tool links route through internal /go/ redirects to official vendor pages.
+- We may earn a commission from qualifying links; it never changes editorial rankings.
+- Contact: hello@devtoolrank.com
