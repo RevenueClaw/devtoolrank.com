@@ -122,13 +122,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://devtoolrank.com/comparison/nordvpn-vs-surfshark-developers-working-remotely</loc>
+    <loc>https://devtoolrank.com/comparison/nordvpn-vs-surfshark</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://devtoolrank.com/comparison/nordvpn-vs-surfshark</loc>
+    <loc>https://devtoolrank.com/comparison/nordvpn-vs-surfshark-developers-working-remotely</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -254,14 +254,20 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://devtoolrank.com/tutorial/containerize-nodejs-app-docker-production</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://devtoolrank.com/best_of/top-5-cicd-tools-solo-developers</loc>
     <lastmod>2026-11-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://devtoolrank.com/tutorial/containerize-nodejs-app-docker-production</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://devtoolrank.com/tutorial/implement-real-time-features-supabase-realtime-subscriptions</loc>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -291,12 +297,6 @@
   </url>
   <url>
     <loc>https://devtoolrank.com/guide/migrate-supabase-to-firebase-2026</loc>
-    <lastmod>2026-11-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://devtoolrank.com/tutorial/implement-real-time-features-supabase-realtime-subscriptions</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -506,13 +506,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://devtoolrank.com/comparison/cloudflare-workers-vs-aws-lambda-vs-vercel-edge-functions</loc>
+    <loc>https://devtoolrank.com/review/bun-review-2026-one-javascript-toolkit-tested</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://devtoolrank.com/review/bun-review-2026-one-javascript-toolkit-tested</loc>
+    <loc>https://devtoolrank.com/comparison/cloudflare-workers-vs-aws-lambda-vs-vercel-edge-functions</loc>
     <lastmod>2026-10-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -662,13 +662,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://devtoolrank.com/comparison/supabase-vs-firebase-backend-as-service-should-choose</loc>
+    <loc>https://devtoolrank.com/review/supabase-review-2026-open-source-firebase-alternative-ready-2</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://devtoolrank.com/review/supabase-review-2026-open-source-firebase-alternative-ready-2</loc>
+    <loc>https://devtoolrank.com/comparison/supabase-vs-firebase-backend-as-service-should-choose</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
