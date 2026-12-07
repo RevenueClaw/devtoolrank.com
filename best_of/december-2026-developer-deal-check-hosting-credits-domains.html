@@ -151,6 +151,7 @@
 <p>December is the one month where developers collectively lose their minds over pricing pages. Every cloud provider, domain registrar, and hosting company rolls out "end of year" promotions, and every year a fresh batch of solo devs signs up for a $0.99 domain that renews at $24, or grabs a $200 cloud credit that expires in 60 days while their side project sits in a private repo.</p>
 <p>This guide is the deal check we wish existed: what's actually being offered in December 2026, how the pricing mechanics work, and where the renewal traps hide. We've pulled from current pricing pages, published promo terms, and aggregated user reports from communities like Hacker News, Reddit's r/webhosting, and LowEndTalk. Where a deal looks good, we say so. Where the fine print bites, we say that louder.</p>
 <h2 id="why-december-deals-are-different">Why December Deals Are Different (and Dangerous)</h2>
+<div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://toolcompare.co/comparisons/" rel="noopener">ToolCompare.co</a> <span style="opacity:.7">(honest SaaS &amp; AI tool comparisons)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
 <p>Two things happen in December that don't happen the rest of the year.</p>
 <p>First, cloud providers are closing their fiscal quarters and years. Sales teams have credit budgets to burn, which is why you see aggressive "spend $25, get $200 in credits" offers this month that quietly vanish in February.</p>
 <p>Second, registrars push first-year domain pricing hard because December registrations renew in December — a month when you're distracted, and when the auto-renewal charge is easy to miss among holiday spending.</p>
@@ -353,6 +354,42 @@
     </div>
 </aside>
 </article>
+        <div class="ai-briefing-capture" style="border:1px solid #2a2a35;border-radius:12px;padding:20px;max-width:520px;margin:28px auto 8px;background:#0f0f14;color:#e8e8ef;">
+  <h3 style="margin:0 0 6px;font-size:18px;">📡 Weekly AI &amp; Compute Briefing</h3>
+  <p style="margin:0 0 12px;font-size:14px;color:#a8a8b8;">
+    Real inference telemetry every Monday: sustained tok/s movers, true $/1M output cost
+    (hidden thinking tokens included), and the hardware deals actually worth buying.
+    No hype, no invented numbers &mdash; unsubscribe anytime.
+  </p>
+  <form id="ai-briefing-form" onsubmit="return aiBriefingSubmit(event)">
+    <input type="hidden" name="site" value="briefing-devtoolrank">
+    <!-- honeypot: keep off-screen, humans never fill it -->
+    <input type="text" name="company_website" value="" tabindex="-1" autocomplete="off"
+           style="position:absolute;left:-9999px;" aria-hidden="true">
+    <input type="email" name="email" required placeholder="you@example.com"
+           style="width:100%;padding:10px;border-radius:8px;border:1px solid #3a3a48;background:#15151d;color:#e8e8ef;margin-bottom:10px;box-sizing:border-box;">
+    <button type="submit" style="width:100%;padding:10px;border:0;border-radius:8px;background:#00c2d8;color:#04121a;font-weight:600;cursor:pointer;">
+      Get the Monday briefing
+    </button>
+    <span id="ai-briefing-msg" style="display:block;margin-top:8px;font-size:13px;"></span>
+  </form>
+</div>
+<script>
+function aiBriefingSubmit(e) {
+  e.preventDefault();
+  var f = e.target, msg = f.querySelector('#ai-briefing-msg');
+  var fd = new FormData(f);   // FormData carries the honeypot field; server treats absence as human
+  fetch('https://chipradar.io/api/affiliate/subscribe', {method: 'POST', body: fd})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      msg.textContent = d.success ? '✓ You're on the list — see you Monday.' : (d.message || 'Signup failed, try again.');
+      msg.style.color = d.success ? '#39d98a' : '#ff7a7a';
+      if (d.success) { f.reset(); document.cookie = 'ai_briefing_subscribed=1; max-age=31536000; path=/'; }
+    })
+    .catch(function(){ msg.textContent = 'Network error — please retry.'; msg.style.color = '#ff7a7a'; });
+  return false;
+}
+</script>
     </main>
 
     <footer class="site-footer">
