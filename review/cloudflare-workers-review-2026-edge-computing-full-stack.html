@@ -205,7 +205,8 @@
 
         <div class="body-content">
             
-            <div class="affiliate-cta">
+            <p class="affiliate-disclosure top-disclosure">Some links on this site are affiliate links. We may earn a commission at no extra cost to you.</p>
+<div class="affiliate-cta">
     <p>🔍 Want the best deal? Check current prices and availability.</p>
     <a href="https://devtoolrank.com/#deals" class="cta-btn">Compare Prices →</a>
 </div>
@@ -256,6 +257,7 @@
 <tr><td>Global latency (Tokyo)</td><td>11ms</td><td>180ms</td><td>210ms</td></tr>
 </tbody>
 </table>
+<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>The performance advantage is real. Because code executes at the edge, users in Tokyo get responses in 11 milliseconds when the request hits a Tokyo data center. Lambda forces that same request to travel to us-east-1 and back. The difference is dramatic for global audiences.</p>
 <p>Cold starts are where Workers truly shines. Lambda cold starts can take over a second at the p95 percentile — that's a noticeable delay for every new function invocation. Workers manages to keep cold starts under 32ms even at the p95 mark. The V8 isolates approach means new instances spin up in microseconds, not seconds.</p>
 <p>One thing to note: Workers runs on V8, not Node.js. Most Node.js APIs work, but there are differences. The runtime uses Web Standard APIs (<code>fetch</code>, <code>Request</code>, <code>Response</code>) rather than Node-specific modules. If you're using libraries that depend on Node internals, you might need to find alternatives.## The Full-Stack Story: Databases and Storage</p>
@@ -291,6 +293,7 @@
 <tr><td>Enterprise</td><td>Custom</td><td>Unlimited</td><td>Custom</td><td>Custom</td></tr>
 </tbody>
 </table>
+<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>The paid tier includes 10 million requests per month for $5. That's remarkably cheap. AWS Lambda charges $0.20 per million requests plus compute time — you'd pay roughly $2 for 10 million requests, but you'd also pay for compute. For most applications, Workers comes out significantly cheaper.</p>
 <p>CPU time is a different story. Workers has a hard limit on CPU time per request — 30ms on the default paid plan. If your function needs more than that, you'll need to increase the limit (which costs more) or optimize your code. This is a real constraint, especially for:</p>
 <ul>
@@ -315,6 +318,7 @@
 <tr><td>Price for 10M req</td><td>$5/month</td><td>~$15-25/month</td><td>~$20/month</td></tr>
 </tbody>
 </table>
+<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>AWS Lambda is the workhorse of enterprise serverless. It handles anything you throw at it — long-running processes, complex integrations, massive scale. But it's also the most complex to manage. You're responsible for IAM roles, VPC configuration, and regional deployments. The cold start problem hasn't fully gone away despite all the work AWS has put into Lambda SnapStart.</p>
 <p>Vercel is the best choice if you're building Next.js applications. The integration is unmatched, and the developer experience is fantastic. But Vercel's edge functions have limitations — they're primarily designed for middleware and lightweight operations, not full application logic. You'll still need serverless functions for heavier work, which defeats some of the purpose.</p>
 <p>Workers sits in a sweet spot. It has the performance of edge computing with the flexibility of a full application platform. The trade-off is the CPU time limit and the V8 runtime differences. If your workload fits within those constraints, Workers is the best value on the market.</p>

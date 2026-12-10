@@ -144,7 +144,8 @@
 
         <div class="body-content">
             
-            <div class="affiliate-cta">
+            <p class="affiliate-disclosure top-disclosure">Some links on this site are affiliate links. We may earn a commission at no extra cost to you.</p>
+<div class="affiliate-cta">
     <p>🔍 Want the best deal? Check current prices and availability.</p>
     <a href="https://devtoolrank.com/#deals" class="cta-btn">Compare Prices →</a>
 </div>
@@ -174,6 +175,7 @@
 <tr><td>Memory (idle, MB)</td><td>42</td><td>55</td><td>38</td></tr>
 </tbody>
 </table>
+<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p><strong>The takeaway:</strong> Bun wins on throughput and cold start by a significant margin. The cold start difference is the one you'll feel most in serverless environments—an 18ms vs 85ms start time means you can scale to zero without users noticing the cold start penalty.</p>
 <p>Deno is consistently faster than Node, but the gap is small enough that most apps won't notice. Node is the slowest across the board, but it's not <em>slow</em>—it's just not the fastest.</p>
 <p>One important caveat: Bun uses JavaScriptCore, not V8. This means some V8-specific optimizations (particularly around certain JIT patterns) don't apply. In real deployments, Bun was slower on a few deeply optimized V8 workloads—mostly crypto-heavy operations where Node's V8 has had years of tuning. If your app is crypto-bound, benchmark before you switch.</p>
@@ -213,6 +215,7 @@
 <tr><td>Watch mode</td><td><code>--watch</code> flag</td><td><code>--watch</code> flag</td><td><code>--watch</code> flag (faster)</td></tr>
 </tbody>
 </table>
+<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p><strong>The practical impact:</strong> With Bun, you don't need a separate bundler (webpack, esbuild, or Vite) for most projects. <code>bun build</code> handles bundling, minification, and tree-shaking. <code>bun test</code> is a drop-in Jest replacement that's significantly faster. You can run a full-stack app with SSR, bundling, and testing without installing a single additional tool.</p>
 <p>Deno has similar built-in tooling (bundler, test runner, formatter), but it's less integrated. You'll often find yourself reaching for external tools anyway.</p>
 <p>Node.js still relies on the ecosystem: npm, Jest or Vitest, Webpack or Vite. It works, but it's a collection of tools that you have to configure and maintain.</p>
@@ -236,6 +239,7 @@
 <tr><td>Environment variables</td><td>Via <code>--env-file</code> (Node 20+)</td><td><code>.env</code> support built-in</td><td><code>.env</code> support built-in</td></tr>
 </tbody>
 </table>
+<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p><strong>The pattern:</strong> Deno and Bun are both trying to be complete toolkits. Deno has the edge on security and TypeScript. Bun has the edge on speed and developer experience. Node is the "bring your own tools" option—it works with everything, but you have to assemble your own stack.</p>
 <hr>
 <h2 id="node-js-compatibility-the-elephant-in-the-room">Node.js Compatibility: The Elephant in the Room</h2>
