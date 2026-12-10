@@ -170,7 +170,6 @@
 <tr><td><code>node:22-distroless</code></td><td>~70 MB</td><td>Works</td><td>No shell. Great for security, painful for debugging.</td></tr>
 </tbody>
 </table>
-<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>My default is <code>bookworm-slim</code>. Alpine's size advantage evaporates the moment you install build tools to compile a native module, and then you're shipping a 200 MB image with a compiler in it. The glibc compatibility is worth the extra 30 MB.</p>
 <p>If you're on a security-sensitive project, <code>distroless</code> is genuinely better — no shell means no <code>curl | bash</code> post-exploitation. Just know you can't <code>docker exec</code> in to poke around.</p>
 <h2 id="step-1-the-code-dockerignore-code-file">Step 1: The <code>.dockerignore</code> file</h2>

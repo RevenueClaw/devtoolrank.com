@@ -226,7 +226,6 @@
 <tr><td>Anonymous auth</td><td>Yes</td><td>Yes</td></tr>
 </tbody>
 </table>
-<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>Both cover the basics well. Firebase’s built-in email enumeration protection is a nice touch — you can block attempts to guess whether an email is registered. Supabase leaves that to you, but you can implement it via RLS and function guards.</p>
 <p><strong>Verdict here:</strong> Firebase edge. It’s more battle‑tested, and the MFA support includes phone SMS out of the box (costly at scale, but convenient). Supabase’s auth is improving fast, but you’ll need to write a bit more SQL for advanced protections.</p>
 <h2 id="database-nosql-vs-postgresql">Database: NoSQL vs PostgreSQL</h2>
@@ -270,7 +269,6 @@
 <tr><td>Direct file upload</td><td>Yes (URL signed with token)</td><td>Yes (signed S3 URLs)</td></tr>
 </tbody>
 </table>
-<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>Supabase’s built‑in image transformation is a killer feature for portfolios or avatar uploads — you can do <code>?width=200&height=200</code> on the fly. Firebase doesn’t offer that natively; you need an external service.</p>
 <p><strong>Storage winner:</strong> Supabase, unless you need massive file sizes (10 TB per file) and already have Google Cloud credits.</p>
 <h2 id="serverless-functions">Serverless Functions</h2>

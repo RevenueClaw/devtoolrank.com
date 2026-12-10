@@ -257,7 +257,6 @@
 <tr><td>Global latency (Tokyo)</td><td>11ms</td><td>180ms</td><td>210ms</td></tr>
 </tbody>
 </table>
-<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>The performance advantage is real. Because code executes at the edge, users in Tokyo get responses in 11 milliseconds when the request hits a Tokyo data center. Lambda forces that same request to travel to us-east-1 and back. The difference is dramatic for global audiences.</p>
 <p>Cold starts are where Workers truly shines. Lambda cold starts can take over a second at the p95 percentile — that's a noticeable delay for every new function invocation. Workers manages to keep cold starts under 32ms even at the p95 mark. The V8 isolates approach means new instances spin up in microseconds, not seconds.</p>
 <p>One thing to note: Workers runs on V8, not Node.js. Most Node.js APIs work, but there are differences. The runtime uses Web Standard APIs (<code>fetch</code>, <code>Request</code>, <code>Response</code>) rather than Node-specific modules. If you're using libraries that depend on Node internals, you might need to find alternatives.## The Full-Stack Story: Databases and Storage</p>

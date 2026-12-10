@@ -175,7 +175,6 @@
 <tr><td>Vendor lock-in</td><td>High — proprietary APIs, no SQL export</td><td>Low — standard Postgres, <code>pg_dump</code> works</td></tr>
 </tbody>
 </table>
-<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>Two rows matter more than the rest. The first is the query model. Firestore forces you to denormalize aggressively and duplicate data because you can't join. Postgres lets you normalize and let the database do the work. That's a design shift, not a syntax swap, and it's where most of your thinking time goes.</p>
 <p>The second is lock-in. Supabase runs on vanilla Postgres, so if you leave Supabase later you take a <code>pg_dump</code> with you and point it at RDS, Neon, or a box in a closet. Leaving Firebase means exporting JSON and rebuilding your data model from scratch. If portability is part of why you're migrating, Supabase is the more honest choice.</p>
 <h2 id="concept-mapping-firebase-to-supabase">Concept mapping: Firebase to Supabase</h2>
@@ -198,7 +197,6 @@
 <tr><td>Cloud Scheduler</td><td><code>pg_cron</code></td></tr>
 </tbody>
 </table>
-<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p>The subcollection row is the one that trips people up. A Firestore subcollection under <code>/users/{uid}/orders/{orderId}</code> becomes an <code>orders</code> table with a <code>user_id</code> column and a foreign key. It sounds trivial. When you have nested subcollections three levels deep, it stops being trivial, and you should plan the schema on paper before you write any migration code.</p>
 <h2 id="step-1-audit-what-you-re-actually-running">Step 1: Audit what you're actually running</h2>
 <p>You can't migrate what you haven't counted. Open the Firebase console and pull numbers for:</p>

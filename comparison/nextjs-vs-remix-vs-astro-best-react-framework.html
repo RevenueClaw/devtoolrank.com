@@ -170,7 +170,6 @@
 <tr><td>Partial Hydration (Islands)</td><td>❌ (full hydration per page)</td><td>❌</td><td>✅ Core feature</td></tr>
 </tbody>
 </table>
-<p class="prices-checked">Prices checked: 2026-12-10</p>
 <p><strong>Next.js</strong> gives you the most rendering options, but the App Router’s server/client boundary can feel arbitrary. You’ll write <code>'use client'</code> at the top of files that need any interactivity, and the mental model of RSCs takes time to internalize.</p>
 <p><strong>Remix</strong> is simpler: every route is a server-side render by default. No static generation, no server components. You get the full React lifecycle on the server, and the client hydrates normally. This makes data loading extremely predictable—you write a <code>loader</code> function, it runs on the server, and the data is available in your component.</p>
 <p><strong>Astro</strong> shines when you want to ship minimal JavaScript. You build pages like HTML-first, then drop in React components with <code>client:load</code>, <code>client:visible</code>, or <code>client:idle</code> directives. The rest of the page is plain HTML/CSS. For content-heavy sites (blogs, docs, marketing pages), this is a huge win—your Lighthouse scores will thank you.</p>
