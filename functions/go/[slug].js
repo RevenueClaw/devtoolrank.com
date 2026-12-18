@@ -14,7 +14,7 @@ const MERCHANTS = {
   },
   "bluehost-basic": {
     "k": "subId2",
-    "u": "https://www.bluehost.com/?subId1=devtoolrank"
+    "u": "https://bluehost.sjv.io/c/7203256/795082/11352?subId1=devtoolrank"
   },
   "clerk": {
     "k": "subId2",
@@ -46,23 +46,23 @@ const MERCHANTS = {
   },
   "inmotionpowershared": {
     "k": "subId2",
-    "u": "https://www.inmotionhosting.com/?subId1=devtoolrank"
+    "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=devtoolrank"
   },
   "linodeakamai": {
     "k": "subId2",
-    "u": "https://www.linode.com/?subId1=devtoolrank"
+    "u": "https://www.linode.com/?r=revenueclaw&subId1=devtoolrank"
   },
   "namecheap-stellar": {
     "k": "subId2",
-    "u": "https://www.namecheap.com/?subId1=devtoolrank"
+    "u": "https://namecheap.pxf.io/c/7203256/386170/5618?subId1=devtoolrank"
   },
   "neon": {
     "k": "subId2",
     "u": "https://neon.tech/?subId1=devtoolrank"
   },
   "nordpass-premium": {
-    "k": "subId2",
-    "u": "https://nordpass.com/?subId1=devtoolrank"
+    "k": "sid2",
+    "u": "https://www.tkqlhce.com/click-101934434-17262576-1773780356000?sid1=devtoolrank"
   },
   "nordvpn": {
     "k": "subId2",
@@ -94,7 +94,7 @@ const MERCHANTS = {
   },
   "sitegroundgogeek": {
     "k": "subId2",
-    "u": "https://www.siteground.com/?subId1=devtoolrank"
+    "u": "https://www.siteground.com/index.htm?afcode=fe3e691fb28a93af4528bdd80f1ef69c&subId1=devtoolrank"
   },
   "stacksocial": {
     "k": "subId2",
