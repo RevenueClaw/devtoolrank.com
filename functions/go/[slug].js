@@ -113,8 +113,8 @@ const MERCHANTS = {
     "u": "https://vercel.com/?ref=revenueclaw&subId1=devtoolrank"
   },
   "wondershare-filmora": {
-    "k": "subId2",
-    "u": "https://filmora.wondershare.com/?subId1=devtoolrank"
+    "k": "sid2",
+    "u": "https://www.kqzyfj.com/click-101934434-11245643?sid1=devtoolrank"
   }
 };
 
