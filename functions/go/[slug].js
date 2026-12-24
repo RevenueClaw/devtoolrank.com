@@ -56,6 +56,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=devtoolrank"
   },
+  "intego": {
+    "k": "sid2",
+    "u": "https://www.tkqlhce.com/click-101934434-15733644?sid1=devtoolrank"
+  },
   "kinsta": {
     "k": "subId2",
     "u": "https://kinsta.com/?kaid=DHTFODRGYGSO&subId1=devtoolrank"
