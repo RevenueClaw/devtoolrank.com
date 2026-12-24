@@ -172,7 +172,6 @@
 </tbody>
 </table></div>
 <h2 id="shadcn-ui-the-you-own-the-code-approach">shadcn/ui: The “You Own the Code” Approach</h2>
-<div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://toolcompare.co/comparisons/" rel="noopener">ToolCompare.co</a> <span style="opacity:.7">(honest SaaS &amp; AI tool comparisons)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
 <p>shadcn/ui isn’t a traditional component library. You don’t install it via npm. Instead, you copy individual component source files into your project. Each component comes as raw Tailwind CSS markup, and you can edit every line. That means no abstraction layer, no runtime styling overhead, and no dependency hell.</p>
 <h3 id="how-it-works">How it works</h3>
 <p>You run <code>npx shadcn@latest add button</code> and it drops a <code>button.tsx</code> file into your <code>components/ui/</code> folder. That file includes the styles inline via Tailwind classes, the Radix UI primitives for accessibility, and a clean React component. You own it. If you want to change the button’s hover color, you just edit the Tailwind classes. No overriding, no <code>!important</code>, no theme tokens to fight.</p>

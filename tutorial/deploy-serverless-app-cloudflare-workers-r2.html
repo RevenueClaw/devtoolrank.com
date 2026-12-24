@@ -213,7 +213,6 @@
 <p>Here's exactly how you do it, what it costs, and where it hurts.</p>
 <hr>
 <h2 id="what-you-re-actually-building">What You're Actually Building</h2>
-<div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://toolcompare.co/comparisons/" rel="noopener">ToolCompare.co</a> <span style="opacity:.7">(honest SaaS &amp; AI tool comparisons)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
 <p>Before we start typing, let's get clear on the architecture. Cloudflare Workers is a serverless execution environment that runs your JavaScript (or WASM) at the edge—meaning your code executes on Cloudflare's network of 300+ data centers, physically close to whoever is making the request.</p>
 <p>R2 is Cloudflare's object storage, similar to AWS S3 but with one major difference: <strong>zero egress fees</strong>. You pay for storage and operations, but you never pay to get your data out. That alone makes it worth a look if you're serving files to users.</p>
 <p>For this tutorial, we'll deploy a simple image gallery app. Users can upload images via a form, and the app stores them in R2 and serves them back. It's simple enough to understand, but it touches all the important pieces: routing, storage, and serving static assets.</p>
