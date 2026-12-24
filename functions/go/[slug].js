@@ -36,6 +36,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank"
   },
+  "domain.com": {
+    "k": "subId2",
+    "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank"
+  },
   "expressvpn": {
     "k": "subId2",
     "u": "https://go.expressvpn.com/c/7203256/1330033/16063?subId1=devtoolrank"
