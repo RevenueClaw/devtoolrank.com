@@ -152,7 +152,7 @@
 </div>
             <p><em>When you buy through links on our site, we may earn a commission.</em></p>
 <p>Real-time features are a trap for solo developers. Not because they're hard to build — they're hard to build <em>correctly</em>. You stand up a WebSocket server in an afternoon, then spend three weeks adding auth, per-row permission checks, reconnect handling, presence tracking, and a message fan-out strategy that doesn't melt under load. By the time you're done, you've built a second backend you have to maintain.</p>
-<p><a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> Realtime is an attempt to skip that. It gives you three primitives on top of the Postgres database you already have, and the permissions model is row-level security — the same policies you wrote for your REST endpoints. That's the pitch. Whether it holds up depends heavily on which of the three primitives you pick, because one of them is significantly better than the others at scale.</p>
+<p><a href="/go/supabase/" rel="nofollow sponsored">Supabase</a> Realtime is an attempt to skip that. It gives you three primitives on top of the Postgres database you already have, and the permissions model is row-level security — the same policies you wrote for your REST endpoints. That's the pitch. Whether it holds up depends heavily on which of the three primitives you pick, because one of them is significantly better than the others at scale.</p>
 <p>This tutorial walks through all three, with working code, real limits, and an honest look at where things break.</p>
 <h2 id="the-three-primitives">The Three Primitives</h2>
 <div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://toolcompare.co/comparisons/" rel="noopener">ToolCompare.co</a> <span style="opacity:.7">(honest SaaS &amp; AI tool comparisons)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
@@ -168,7 +168,7 @@
 <p>One client, one socket, many channels. That detail matters later when you're debugging.</p>
 <h2 id="setup">Setup</h2>
 <p>Install the client:</p>
-<pre><code>npm install @<a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a>/supabase-js
+<pre><code>npm install @<a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a>/<a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a>-js
 <p></code></pre></p>
 <pre><code>import { createClient } from '@supabase/supabase-js'
 <p>const supabase = createClient(</p>

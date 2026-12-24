@@ -161,7 +161,7 @@
 <thead><tr><th>Tool</th><th>Model</th><th>Free Tier</th><th>Entry Paid Plan</th><th>Best For</th></tr></thead>
 <tbody>
 <tr><td><strong>Neon</strong></td><td>Serverless Postgres</td><td>0.5 GB storage, ~190 compute hrs</td><td>~$19/mo (Launch)</td><td>Most SaaS apps that want plain Postgres</td></tr>
-<tr><td><strong><a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a></strong></td><td>Postgres + backend suite</td><td>500 MB DB, pauses when idle</td><td>~$25/mo per project</td><td>Teams that want auth, storage, and realtime included</td></tr>
+<tr><td><strong><a href="/go/supabase/" rel="nofollow sponsored">Supabase</a></strong></td><td>Postgres + backend suite</td><td>500 MB DB, pauses when idle</td><td>~$25/mo per project</td><td>Teams that want auth, storage, and realtime included</td></tr>
 <tr><td><strong>PlanetScale</strong></td><td>MySQL (Vitess) + Postgres</td><td>None</td><td>~$39/mo (Scaler)</td><td>High-traffic apps with frequent schema changes</td></tr>
 <tr><td><strong>Turso</strong></td><td>SQLite / libSQL at the edge</td><td>500 DBs, 9 GB, 1B row reads</td><td>~$29/mo</td><td>Multi-tenant apps with per-user databases</td></tr>
 <tr><td><strong>MongoDB Atlas</strong></td><td>Document (NoSQL)</td><td>512 MB (M0)</td><td>~$57/mo (M10)</td><td>Flexible schemas and content-heavy products</td></tr>
@@ -194,7 +194,7 @@
 <p>If your SaaS is a fairly standard CRUD app on Postgres and you don't need auth or file storage bundled in, this is where I'd start. The branching alone removes a category of production incidents.</p>
 <h2 id="2-supabase-best-all-in-one-backend-for-solo-builders">2. <a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> — Best All-in-One Backend for Solo Builders</h2>
 <p><a class="cta-btn cta-inline" href="https://supabase.com/?ref=devtoolrank" rel="nofollow sponsored">Check Supabase Current Deal →</a></p>
-<p>Supabase is Postgres with the rest of the backend attached: authentication, row-level security, file storage, realtime subscriptions, edge functions, and a decent admin UI. If you're a solo developer shipping a SaaS in a weekend, the amount of infrastructure you skip is hard to overstate. Auth alone is usually a two-week detour.</p>
+<p><a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> is Postgres with the rest of the backend attached: authentication, row-level security, file storage, realtime subscriptions, edge functions, and a decent admin UI. If you're a solo developer shipping a SaaS in a weekend, the amount of infrastructure you skip is hard to overstate. Auth alone is usually a two-week detour.</p>
 <p>The row-level security model is the piece worth understanding. You write policies in SQL and Postgres enforces tenant isolation at the database layer, not in your application code. Get it right and you have a genuinely strong multi-tenant security posture. Get it wrong and you have a data leak. There's no middle ground,</p>
             <div class="affiliate-cta">
     <p>🔍 Want the best deal? Check current prices and availability.</p>
