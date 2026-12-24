@@ -13,7 +13,7 @@
     <meta name="keywords" content="dockerize node.js app, docker tutorial, containerization guide, node.js docker production, multi-stage dockerfile, docker deployment">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/containerize-nodejs-app-docker-production">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Containerize a Node.js App with Docker...
 </nav>
         <header class="article-header">
+            
             <h1>How to Containerize a Node.js App with Docker for Production</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-11-23">November 23, 2026</time>
                 <span>·</span>
                 <span class="reading-time">7 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#how-to-containerize-a-node-js-app-with-docker-for-production">How to Containerize a Node.js App with Docker for Production</a><a href="#why-bother-containerizing-a-node-app-at-all">Why bother containerizing a Node app at all?</a><a href="#the-base-image-decision">The base image decision</a><a href="#step-1-the-code-dockerignore-code-file">Step 1: The .dockerignore file</a><a href="#step-2-a-production-dockerfile">Step 2: A production Dockerfile</a><a href="#runtime-stage">---------- runtime stage ----------</a></div>
 
         <div class="body-content">
             
@@ -162,7 +164,7 @@
 <p>The cost is real: an extra build step in CI, a registry to manage, and a debugging experience that's slightly worse than SSHing into a box and reading logs. For a small API, that's usually still a good trade. For a static site, it's overkill.</p>
 <h2 id="the-base-image-decision">The base image decision (and why it matters more than you think)</h2>
 <p>Before the Dockerfile, pick your base. This single line drives your image size, your attack surface, and whether native modules compile.</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Base image</th><th>Approx. compressed size</th><th>Native modules</th><th>Notes</th></tr></thead>
 <tbody>
 <tr><td><code>node:22</code></td><td>~350 MB</td><td>Works</td><td>Full Debian. Almost never what you want.</td></tr>
@@ -170,7 +172,7 @@
 <tr><td><code>node:22-alpine</code></td><td>~50 MB</td><td>Needs <code>python3 <a href="https://www.make.com/en/register?pc=shaynesailab" rel="nofollow sponsored">Make</a> g++</code></td><td>musl libc. Breaks prebuilt binaries like some <code>sharp</code>/<code>bcrypt</code> builds.</td></tr>
 <tr><td><code>node:22-distroless</code></td><td>~70 MB</td><td>Works</td><td>No shell. Great for security, painful for debugging.</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>My default is <code>bookworm-slim</code>. Alpine's size advantage evaporates the moment you install build tools to compile a native module, and then you're shipping a 200 MB image with a compiler in it. The glibc compatibility is worth the extra 30 MB.</p>
 <p>If you're on a security-sensitive project, <code>distroless</code> is genuinely better — no shell means no <code>curl | bash</code> post-exploitation. Just know you can't <code>docker exec</code> in to poke around.</p>
 <h2 id="step-1-the-code-dockerignore-code-file">Step 1: The <code>.dockerignore</code> file</h2>

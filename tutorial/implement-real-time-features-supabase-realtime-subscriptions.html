@@ -13,7 +13,7 @@
     <meta name="keywords" content="supabase realtime, real-time features, live updates tutorial, supabase broadcast, supabase presence, postgres changes">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/implement-real-time-features-supabase-realtime-subscriptions">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Implement Real-Time Features with...
 </nav>
         <header class="article-header">
+            
             <h1>How to Implement Real-Time Features with Supabase Realtime Subscriptions</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-11-22">November 22, 2026</time>
                 <span>·</span>
                 <span class="reading-time">2 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#the-three-primitives">The Three Primitives</a><a href="#setup">Setup</a><a href="#part-1-postgres-changes">Part 1: Postgres Changes</a></div>
 
         <div class="body-content">
             
@@ -157,14 +159,14 @@
 <h2 id="the-three-primitives">The Three Primitives</h2>
 <div class="inbody-network" style="margin:22px 0;padding:14px 16px;border:1px solid #e2e8f0;border-left:3px solid #6366f1;border-radius:8px;background:#f8fafc;font-size:0.95em"><strong>🔗 Also in our network:</strong> <a href="https://toolcompare.co/comparisons/" rel="noopener">ToolCompare.co</a> <span style="opacity:.7">(honest SaaS &amp; AI tool comparisons)</span> &middot; <a href="https://automatecompare.com/comparisons/" rel="noopener">AutomateCompare.com</a> <span style="opacity:.7">(automation &amp; workflow tools)</span></div>
 <p>Most people say "<a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> Realtime" and mean one thing. It's actually three distinct products sharing a single WebSocket connection:</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Primitive</th><th>What it does</th><th>Backed by</th></tr></thead>
 <tbody>
 <tr><td><strong>Postgres Changes</strong></td><td>Streams INSERT/UPDATE/DELETE events for a table via logical replication</td><td>Your database's WAL</td></tr>
 <tr><td><strong>Broadcast</strong></td><td>Fire-and-forget messages between clients, or from a database trigger</td><td>Ephemeral in-memory pub/sub</td></tr>
 <tr><td><strong>Presence</strong></td><td>Shared state that syncs on join/leave — "who's online," cursors, typing indicators</td><td>Ephemeral, tied to connection lifecycle</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>One client, one socket, many channels. That detail matters later when you're debugging.</p>
 <h2 id="setup">Setup</h2>
 <p>Install the client:</p>

@@ -13,7 +13,7 @@
     <meta name="keywords" content="migrate firebase to supabase, database migration, supabase guide, firestore to postgres, firebase alternative">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/migrate-firebase-supabase-complete-step-by-step-guide">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Migrate from Firebase to Supabase...
 </nav>
         <header class="article-header">
+            
             <h1>How to Migrate from Firebase to Supabase: Complete Step-by-Step Guide</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-11-25">November 25, 2026</time>
                 <span>·</span>
                 <span class="reading-time">7 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#how-to-migrate-from-firebase-to-supabase-complete-step-by-step-guide">How to Migrate from Firebase to Supabase: Complete Step-by-Step Guide</a><a href="#firebase-vs-supabase-what-each-one-actually-gives-you">Firebase vs Supabase: what each one actually gives you</a><a href="#concept-mapping-firebase-to-supabase">Concept mapping: Firebase to Supabase</a><a href="#step-1-audit-what-you-re-actually-running">Step 1: Audit what you&#x27;re actually running</a><a href="#step-2-create-the-supabase-project-and-design-the-schema">Step 2: Create the Supabase project and design the schema</a><a href="#step-3-migrate-auth-users">Step 3: Migrate auth users</a></div>
 
         <div class="body-content">
             
@@ -158,7 +160,7 @@
 <p>This guide walks through that mapping and the actual migration sequence. Nothing here assumes you're starting from scratch — it assumes you have a live Firebase app with real users and real data, and you'd rather not lose either.</p>
 <h2 id="firebase-vs-supabase-what-each-one-actually-gives-you">Firebase vs <a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a>: what each one actually gives you</h2>
 <p>Before touching a single line of code, it helps to see the two platforms side by side. They overlap in roughly 60% of their surface area, and the gaps on either side are where migration pain lives.</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Capability</th><th>Firebase</th><th>Supabase</th></tr></thead>
 <tbody>
 <tr><td>Primary database</td><td>Firestore (document/NoSQL) or Realtime Database</td><td>Postgres 15+ (relational, full SQL)</td></tr>
@@ -175,12 +177,12 @@
 <tr><td>Local development</td><td>Emulator Suite</td><td><code>supabase start</code> (full local stack in Docker)</td></tr>
 <tr><td>Vendor lock-in</td><td>High — proprietary APIs, no SQL export</td><td>Low — standard Postgres, <code>pg_dump</code> works</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>Two rows matter more than the rest. The first is the query model. Firestore forces you to denormalize aggressively and duplicate data because you can't join. Postgres lets you normalize and let the database do the work. That's a design shift, not a syntax swap, and it's where most of your thinking time goes.</p>
 <p>The second is lock-in. Supabase runs on vanilla Postgres, so if you leave Supabase later you take a <code>pg_dump</code> with you and point it at RDS, Neon, or a box in a closet. Leaving Firebase means exporting JSON and rebuilding your data model from scratch. If portability is part of why you're migrating, Supabase is the more honest choice.</p>
 <h2 id="concept-mapping-firebase-to-supabase">Concept mapping: Firebase to Supabase</h2>
 <p>Keep this table open while you work. Nearly every Firestore concept has a Postgres counterpart, though a few are one-to-many.</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Firebase</th><th>Supabase equivalent</th></tr></thead>
 <tbody>
 <tr><td>Collection</td><td>Table</td></tr>
@@ -197,7 +199,7 @@
 <tr><td>Firebase UID</td><td><code>auth.users.id</code> (UUID)</td></tr>
 <tr><td>Cloud Scheduler</td><td><code>pg_cron</code></td></tr>
 </tbody>
-</table>
+</table></div>
 <p>The subcollection row is the one that trips people up. A Firestore subcollection under <code>/users/{uid}/orders/{orderId}</code> becomes an <code>orders</code> table with a <code>user_id</code> column and a foreign key. It sounds trivial. When you have nested subcollections three levels deep, it stops being trivial, and you should plan the schema on paper before you write any migration code.</p>
 <h2 id="step-1-audit-what-you-re-actually-running">Step 1: Audit what you're actually running</h2>
 <p>You can't migrate what you haven't counted. Open the Firebase console and pull numbers for:</p>

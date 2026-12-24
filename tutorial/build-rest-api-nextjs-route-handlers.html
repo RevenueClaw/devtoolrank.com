@@ -13,7 +13,7 @@
     <meta name="keywords" content="next.js api tutorial, rest api nextjs, api development, next.js route handlers, next.js app router">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/build-rest-api-nextjs-route-handlers">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Build a REST API with Next.js Route...
 </nav>
         <header class="article-header">
+            
             <h1>How to Build a REST API with Next.js Route Handlers</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-09-07">September 07, 2026</time>
                 <span>·</span>
                 <span class="reading-time">9 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#verdict-should-you-use-next-js-route-handlers">Verdict: Should You Use Next.js Route Handlers?</a><a href="#how-to-build-a-rest-api-with-next-js-route-handlers">How to Build a REST API with Next.js Route Handlers</a><a href="#what-are-next-js-route-handlers">What Are Next.js Route Handlers?</a><a href="#step-by-step-building-a-rest-api">Step-by-Step: Building a REST API</a><a href="#1-set-up-the-project">1. Set Up the Project</a><a href="#2-define-the-data-model">2. Define the Data Model</a></div>
 
         <div class="body-content">
             
@@ -327,7 +329,7 @@
 <p>Edge runtime is faster (deploys to <a href="https://vercel.com/?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>’s edge network) but has constraints: no <code>Buffer</code>, no <code>process.env</code> at runtime (use <code>process.env</code> at build time or <code>NextRequest</code>’s <code>geo</code> and <code>ip</code>), and limited Node.js APIs. For most CRUD APIs, Node.js runtime is fine. Use Edge when you need global low latency for read-heavy endpoints.</p>
 <hr>
 <h2 id="comparison-route-handlers-vs-other-api-approaches">Comparison: Route Handlers vs Other API Approaches</h2>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Feature</th><th>Next.js Route Handlers</th><th>Express.js (standalone)</th><th>Next.js Pages Router API</th></tr></thead>
 <tbody>
 <tr><td><strong>File-based routing</strong></td><td>Yes (App Router)</td><td>No (manual)</td><td>Yes (Pages Router)</td></tr>
@@ -341,7 +343,7 @@
 <tr><td><strong>Hosting options</strong></td><td><a href="https://vercel.com/?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>, Netlify, self-hosted</td><td>Any Node.js host</td><td>Same as Route Handlers</td></tr>
 <tr><td><strong>Pricing (free tier limits)</strong></td><td><a href="https://vercel.com/?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>: 100k requests/month, 100GB bandwidth; Netlify: 125k requests/month</td><td>Self-hosted: server cost</td><td>Same as Route Handlers</td></tr>
 </tbody>
-</table>
+</table></div>
 <p><strong>Verdict on the table:</strong> Route Handlers are the most integrated option for full-stack Next.js apps. They share the same routing, middleware, and deployment as your frontend. Express.js is better if you want a separate backend that can be scaled independently. Pages Router API routes are legacy but still work – just less flexible.</p>
 <hr>
 <h2 id="pros-and-cons-of-next-js-route-handlers">Pros and Cons of Next.js Route Handlers</h2>

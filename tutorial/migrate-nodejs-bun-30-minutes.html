@@ -13,7 +13,7 @@
     <meta name="keywords" content="migrate to bun, node to bun migration, javascript runtime upgrade, bun vs node, bun runtime tutorial">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/migrate-nodejs-bun-30-minutes">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Migrate from Node.js to Bun in 30...
 </nav>
         <header class="article-header">
+            
             <h1>How to Migrate from Node.js to Bun in 30 Minutes</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-09-22">September 22, 2026</time>
                 <span>·</span>
                 <span class="reading-time">12 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#the-verdict">The Verdict</a><a href="#why-bother-migrating-to-bun">Why Bother Migrating to Bun?</a><a href="#pre-migration-checklist">Pre-Migration Checklist</a><a href="#step-1-install-bun">Step 1: Install Bun</a><a href="#step-2-the-code-bun-install-code-dance">Step 2: The bun install Dance</a><a href="#step-3-handle-the-node-js-built-ins">Step 3: Handle the Node.js Built-ins</a></div>
 
         <div class="body-content">
             
@@ -285,7 +287,7 @@
 <p>Of course, your mileage will vary depending on what your server actually does. If you’re just passing JSON around, you might see a 10-20% improvement. If you’re doing heavy computation, you might not see any improvement at all. But for I/O-bound workloads, Bun is the clear winner.</p>
 <hr>
 <h2 id="step-9-the-migration-comparison-table">Step 9: The Migration Comparison Table</h2>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Feature</th><th>Node.js (v22)</th><th>Bun (v1.2)</th></tr></thead>
 <tbody>
 <tr><td><strong>Install size</strong></td><td>~50 MB</td><td>~90 MB (includes bundler, test runner, etc.)</td></tr>
@@ -300,7 +302,7 @@
 <tr><td><strong>Maturity</strong></td><td>15+ years, battle-tested</td><td>3 years, rapidly improving</td></tr>
 <tr><td><strong>Cost</strong></td><td>Free, open source</td><td>Free, open source</td></tr>
 </tbody>
-</table>
+</table></div>
 <hr>
 <h2 id="step-10-the-migration-script">Step 10: The Migration Script (Automate Everything)</h2>
 <p>To <a href="https://www.make.com/en/register?pc=shaynesailab" rel="nofollow sponsored">Make</a> this repeatable, here’s a simple bash script you can run to migrate a project in one shot:</p>

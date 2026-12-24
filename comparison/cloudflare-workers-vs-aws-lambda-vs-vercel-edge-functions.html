@@ -13,7 +13,7 @@
     <meta name="keywords" content="cloudflare workers vs lambda, serverless comparison, edge functions, aws lambda pricing, vercel edge functions, serverless platforms 2027">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/comparison/cloudflare-workers-vs-aws-lambda-vs-vercel-edge-functions">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -163,15 +163,17 @@
     Cloudflare Workers vs AWS Lambda vs Vercel...
 </nav>
         <header class="article-header">
+            
             <h1>Cloudflare Workers vs AWS Lambda vs Vercel Edge Functions: Which Serverless Platform Wins in 2027?</h1>
             <div class="meta-row">
                 <span class="badge badge-comparison">Comparison</span>
                 <time datetime="2026-10-19">October 19, 2026</time>
                 <span>·</span>
                 <span class="reading-time">10 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#pricing-model">Pricing Model</a><a href="#the-verdict">The Verdict</a><a href="#cloudflare-workers-vs-aws-lambda-vs-vercel-edge-functions-which-serverless-platform-wins-in-2027">Cloudflare Workers vs AWS Lambda vs Vercel Edge Functions: Which Serverless Platform Wins in 2027?</a><a href="#the-30-second-version">The 30-Second Version</a><a href="#how-each-platform-actually-runs-your-code">How Each Platform Actually Runs Your Code</a><a href="#cloudflare-workers-v8-isolates">Cloudflare Workers: V8 Isolates</a></div>
 
         <div class="body-content">
             
@@ -203,7 +205,7 @@
 <p>Vercel Edge Functions run on the same isolate model as Workers. Cold starts are near-instant. But Vercel's edge network is smaller than Cloudflare's, and the runtime is deliberately limited to the Web API standard. You get <code>fetch</code>, <code>Request</code>, <code>Response</code>, and a subset of Node.js APIs — but not the full Node runtime. Vercel also offers traditional serverless functions (Node.js) for heavier work, so you end up choosing per-route.</p>
 <h2 id="feature-breakdown">Feature Breakdown</h2>
 <h3 id="execution-limits">Execution Limits</h3>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Limit</th><th>Cloudflare Workers</th><th>AWS Lambda</th><th>Vercel Edge Functions</th></tr></thead>
 <tbody>
 <tr><td>Max execution time</td><td>30s CPU (configurable up to 5 min)</td><td>15 minutes</td><td>30 seconds</td></tr>
@@ -215,7 +217,7 @@
 <tr><td>Persistent connections</td><td>Yes (Durable Objects)</td><td>Yes</td><td>No</td></tr>
 <tr><td>Cron / scheduled</td><td>Yes</td><td>Yes (EventBridge)</td><td>Yes (Vercel Cron)</td></tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="pricing-model">Pricing Model</h3>
 <p>This is where the three platforms diverge sharply. Lambda charges for both requests and compute duration. Workers charges primarily for requests, with CPU time as a secondary meter. Vercel bundles edge invocations into your plan and charges overage.</p>
 <p><strong>Cloudflare Workers</strong></p>

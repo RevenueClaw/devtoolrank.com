@@ -13,7 +13,7 @@
     <meta name="keywords" content="github actions ci/cd, deployment pipeline, devops tutorial, github actions tutorial, ci cd pipeline">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/set-up-cicd-github-actions-15-minutes">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Set Up CI/CD with GitHub Actions in 15...
 </nav>
         <header class="article-header">
+            
             <h1>How to Set Up CI/CD with GitHub Actions in 15 Minutes</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-08-12">August 12, 2026</time>
                 <span>·</span>
                 <span class="reading-time">9 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#pricing-what-does-it-actually-cost">Pricing: What Does It Actually Cost?</a><a href="#verdict">Verdict</a><a href="#what-we-re-building">What We&#x27;re Building</a><a href="#prerequisites">Prerequisites</a><a href="#step-1-set-up-your-github-repository">Step 1: Set Up Your GitHub Repository</a><a href="#step-2-write-the-ci-cd-workflow">Step 2: Write the CI/CD Workflow</a></div>
 
         <div class="body-content">
             
@@ -242,14 +244,14 @@
 <li>Click "New repository secret"</li>
 </ul>
 <p>Add these three secrets:</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Secret Name</th><th>Value</th></tr></thead>
 <tbody>
 <tr><td><code>DEPLOY_HOST</code></td><td>Your server's IP address or domain</td></tr>
 <tr><td><code>DEPLOY_USER</code></td><td>The SSH user (usually <code>root</code> or <code>deploy</code>)</td></tr>
 <tr><td><code>DEPLOY_KEY</code></td><td>Your <strong>private</strong> SSH key (the one with no <code>.pub</code> extension)</td></tr>
 </tbody>
-</table>
+</table></div>
 <p><strong>Important</strong>: The SSH key you use must be in PEM format. If you generated your key with <code>ssh-keygen -m PEM</code>, it'll work. Modern OpenSSH defaults won't. Run this if you need to convert:</p>
 <pre><code>ssh-keygen -p -m PEM -f ~/.ssh/id_rsa
 <p></code></pre></p>
@@ -331,7 +333,7 @@
 <p>Or you can use GitHub Environments, which let you set approval requirements and specific secrets per environment.</p>
 <h2 id="pricing-what-does-it-actually-cost">Pricing: What Does It Actually Cost?</h2>
 <p>GitHub Actions gives you <strong>free minutes</strong> based on your plan:</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Plan</th><th>Free Minutes/Month</th><th>Additional Cost</th></tr></thead>
 <tbody>
 <tr><td>Free (public repos)</td><td>Unlimited</td><td>N/A</td></tr>
@@ -339,10 +341,10 @@
 <tr><td>Team</td><td>3,000</td><td>$0.008/min</td></tr>
 <tr><td>Enterprise</td><td>50,000</td><td>$0.004/min</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>For context: Our example workflow takes about 3-4 minutes to run. That's roughly 300 runs per month on the free tier for private repos. Most indie developers won't hit the limit unless they're pushing dozens of times per day.</p>
 <p>Alternative tools worth comparing:</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Tool</th><th>Free Tier</th><th>Minute Limit</th><th>Integration</th></tr></thead>
 <tbody>
 <tr><td>GitHub Actions</td><td>Yes (2,000 min/mo)</td><td>Per-plan</td><td>Deep GitHub integration</td></tr>
@@ -351,7 +353,7 @@
 <tr><td>Jenkins</td><td>Self-hosted</td><td>Unlimited</td><td>Plugin ecosystem</td></tr>
 <tr><td><a href="https://railway.app?ref=devtoolrank" rel="nofollow sponsored">Railway</a></td><td>Yes ($5 credit)</td><td>Usage-based</td><td>Auto-deploys from GitHub</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>If you're already on GitHub, Actions is the obvious choice. But CircleCI offers more free minutes if you're just experimenting.</p>
 <h2 id="pros-and-cons">Pros and Cons</h2>
 <h3 id="what-works-well">What Works Well</h3>

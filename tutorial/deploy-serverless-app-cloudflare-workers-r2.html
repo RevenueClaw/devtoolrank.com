@@ -13,7 +13,7 @@
     <meta name="keywords" content="cloudflare workers tutorial, serverless deployment, r2 storage, cloudflare workers vs aws lambda">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/deploy-serverless-app-cloudflare-workers-r2">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -187,15 +187,17 @@
     How to Deploy a Serverless App with Cloudflare...
 </nav>
         <header class="article-header">
+            
             <h1>How to Deploy a Serverless App with Cloudflare Workers and R2</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-09-15">September 15, 2026</time>
                 <span>·</span>
                 <span class="reading-time">11 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#verdict-should-you-use-cloudflare-workers-and-r2">Verdict: Should You Use Cloudflare Workers and R2?</a><a href="#what-you-re-actually-building">What You&#x27;re Actually Building</a><a href="#prerequisites">Prerequisites</a><a href="#step-1-scaffold-your-worker">Step 1: Scaffold Your Worker</a><a href="#step-2-create-an-r2-bucket-and-bind-it">Step 2: Create an R2 Bucket and Bind It</a><a href="#step-3-write-the-worker-code">Step 3: Write the Worker Code</a></div>
 
         <div class="body-content">
             
@@ -331,7 +333,7 @@
 <hr>
 <h2 id="what-about-costs">What About Costs?</h2>
 <p>Here's the part that makes Cloudflare Workers and R2 genuinely attractive for small teams and indie developers.</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Service</th><th>Cloudflare Workers + R2</th><th>AWS Lambda + S3</th></tr></thead>
 <tbody>
 <tr><td>Free tier</td><td>100K requests/day, 10 GB storage</td><td>1M requests/month, 5 GB storage</td></tr>
@@ -342,7 +344,7 @@
 <tr><td>Deployment</td><td>Seconds via <code>wrangler deploy</code></td><td>Minutes via CloudFormation/SAM</td></tr>
 <tr><td>Global edge</td><td>Included (300+ locations)</td><td>Extra cost (CloudFront)</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>The numbers tell a clear story. For a small app serving a few thousand users, Cloudflare will likely cost you <strong>nothing</strong>—or a few dollars at most. On AWS, you might also stay in the free tier, but the moment you start serving real traffic with images or files, egress fees sneak up on you.</p>
 <p>AWS's published S3 and CloudFront pricing, along with documented developer reports, show how a single Reddit-shared image can land an indie project with a $50 AWS bill. That's not a hypothetical—it happens constantly.</p>
 <p>But let me be fair about the trade-offs. AWS gives you a much deeper ecosystem: managed databases, queue systems, machine learning services, and enterprise-grade support. If you're building something that needs those tools, Cloudflare's offerings will feel thin. More on that in the pros/cons section.</p>

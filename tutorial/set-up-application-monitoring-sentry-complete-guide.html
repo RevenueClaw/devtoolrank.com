@@ -13,7 +13,7 @@
     <meta name="keywords" content="sentry setup, application monitoring tutorial, error tracking guide, sentry pricing, sentry sdk, sentry source maps">
         <meta name="impact-site-verification" value="72e78125-83d8-4a51-b7db-e3ad7e2be67b">
     <link rel="canonical" href="https://devtoolrank.com/tutorial/set-up-application-monitoring-sentry-complete-guide">
-    <link rel="stylesheet" href="/style.css?v=e38f6c9009">
+    <link rel="stylesheet" href="/style.css?v=7589ebc551">
     <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -134,15 +134,17 @@
     How to Set Up Application Monitoring with...
 </nav>
         <header class="article-header">
+            
             <h1>How to Set Up Application Monitoring with Sentry: Complete Guide</h1>
             <div class="meta-row">
                 <span class="badge badge-tutorial">Tutorial</span>
                 <time datetime="2026-11-03">November 03, 2026</time>
                 <span>·</span>
                 <span class="reading-time">5 min read</span>
-                <span class="affiliate-tag">🔄 Affiliate Links</span>
+                <span class="affiliate-tag">Affiliate Links</span>
             </div>
         </header>
+        <div class="dr-jumpbox"><div class="dr-jump-head">Jump to Verdict</div><a href="#sentry-pricing-compared">Sentry Pricing Compared</a><a href="#how-to-set-up-application-monitoring-with-sentry-complete-guide">How to Set Up Application Monitoring with Sentry: Complete Guide</a><a href="#what-sentry-actually-does">What Sentry Actually Does</a><a href="#step-1-create-a-project-and-grab-your-dsn">Step 1: Create a Project and Grab Your DSN</a><a href="#step-2-install-the-sdk">Step 2: Install the SDK</a><a href="#step-3-install-the-sdk">Step 3: Install the SDK</a></div>
 
         <div class="body-content">
             
@@ -168,7 +170,7 @@
 <hr>
 <h2 id="sentry-pricing-compared">Sentry Pricing Compared</h2>
 <p>Sentry moved to usage-based billing, which means the headline price is a floor, not a ceiling. Here's roughly what the plans look like as of writing — verify on the pricing page, because these numbers shift.</p>
-<table class="price-table">
+<div class="table-wrap"><table class="price-table">
 <thead><tr><th>Plan</th><th>Price (annual billing)</th><th>Errors included</th><th>Spans included</th><th>Replays included</th><th>Notable limits</th></tr></thead>
 <tbody>
 <tr><td>Developer</td><td>Free</td><td>5,000/mo</td><td>10M/mo</td><td>50/mo</td><td>1 user, 30-day retention, community support</td></tr>
@@ -176,7 +178,7 @@
 <tr><td>Business</td><td>~$80/mo</td><td>50,000/mo + pay-as-you-go</td><td>5M/mo + PAYG</td><td>500/mo + PAYG</td><td>SSO, custom dashboards, 90-day retention</td></tr>
 <tr><td>Enterprise</td><td>Custom</td><td>Negotiated</td><td>Negotiated</td><td>Negotiated</td><td>SAML SSO, HIPAA/BAA, data residency, dedicated support</td></tr>
 </tbody>
-</table>
+</table></div>
 <p>The important detail: on Team and Business, you can exceed the included volume and pay per-unit, or set hard rate limits per project. Spike protection is on by default and will throttle a runaway error loop before it costs you $400 overnight. Turn it on, keep it on.</p>
 <p><a class="cta-btn cta-inline" href="https://sentry.io/pricing/" rel="nofollow sponsored">View Sentry Live Pricing →</a></p>
 <hr>
