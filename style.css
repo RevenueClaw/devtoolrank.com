@@ -1206,3 +1206,9 @@ td .ra1-badge { white-space: normal; }
     .hub-cards { grid-template-columns: 1fr; }
     .hub-hero { flex-direction: column; align-items: flex-start; gap: 16px; }
 }
+
+
+/* site=devtoolrank — developer/terminal: monospace headings, sharp cards */
+.site-devtoolrank{font-family:'IBM Plex Sans',system-ui,sans-serif;}
+.site-devtoolrank h1,.site-devtoolrank h2,.site-devtoolrank h3{font-family:'IBM Plex Mono',ui-monospace,'SFMono-Regular',monospace;letter-spacing:-.02em;}
+.site-devtoolrank .verdict-table-wrap{border-radius:2px;border:1px solid #c7d2d0;padding:14px 14px 4px;background:#f3f7f6;}
