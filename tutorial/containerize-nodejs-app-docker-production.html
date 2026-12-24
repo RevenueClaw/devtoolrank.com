@@ -148,7 +148,7 @@
 
         <div class="body-content">
             
-            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/railway/" rel="nofollow sponsored" class="cta-btn">Check Railway Pricing →</a></div>
+            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/railway/?src_page=containerize-nodejs-app-docker-production" rel="nofollow sponsored" class="cta-btn">Check Railway Pricing →</a></div>
             <p><em>When you buy through links on our site, we may earn a commission.</em></p>
 <h2 id="how-to-containerize-a-node-js-app-with-docker-for-production">How to Containerize a Node.js App with Docker for Production</h2>
 <p>Most Docker tutorials for Node.js stop at <code>FROM node:latest</code> and <code>CMD ["npm", "start"]</code>. That gets you a container. It doesn't get you a container you'd want running at 3 a.m. when your payment webhook handler is the only thing between you and an angry customer.</p>
@@ -156,7 +156,7 @@
 <p>Let me be upfront about the tradeoffs too. Docker adds real overhead for a solo developer — build times, image registry costs, a whole extra layer of debugging. We'll get to when it's worth it and when it isn't.</p>
 <h2 id="why-bother-containerizing-a-node-app-at-all">Why bother containerizing a Node app at all?</h2>
 <p>You can deploy Node without Docker. <code>git push</code> to a platform that runs <code>npm start</code> and you're done. So what does the container buy you?</p>
-<p>Three things, mostly. First, <strong>environment parity</strong> — the Node version, the OS libs, the <code>sharp</code> binary compiled against glibc instead of musl. If it works on your laptop's container, it works in production because it's the same filesystem. Second, <strong>immutable artifacts</strong> — the image you tested in staging is byte-for-byte the image running in prod. No "well, the server had a different Node patch version." Third, <strong>portability</strong> — the same image runs on <a href="/go/railway/" rel="nofollow sponsored">Railway</a>, Fly.io, ECS, or a $6 VPS. You're not locked into a buildpack.</p>
+<p>Three things, mostly. First, <strong>environment parity</strong> — the Node version, the OS libs, the <code>sharp</code> binary compiled against glibc instead of musl. If it works on your laptop's container, it works in production because it's the same filesystem. Second, <strong>immutable artifacts</strong> — the image you tested in staging is byte-for-byte the image running in prod. No "well, the server had a different Node patch version." Third, <strong>portability</strong> — the same image runs on <a href="/go/railway/?src_page=containerize-nodejs-app-docker-production" rel="nofollow sponsored">Railway</a>, Fly.io, ECS, or a $6 VPS. You're not locked into a buildpack.</p>
 <p>The cost is real: an extra build step in CI, a registry to manage, and a debugging experience that's slightly worse than SSHing into a box and reading logs. For a small API, that's usually still a good trade. For a static site, it's overkill.</p>
 <h2 id="the-base-image-decision">The base image decision (and why it matters more than you think)</h2>
 <p>Before the Dockerfile, pick your base. This single line drives your image size, your attack surface, and whether native modules compile.</p>
@@ -283,7 +283,7 @@
 <p>-t registry.example.com/my-api:$(git rev-parse --short HEAD) --push .</p>
 <p></code></pre></p>
 <p>Tag with the git SHA</p>
-            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/railway/" rel="nofollow sponsored" class="cta-btn">Check Railway Pricing →</a></div>
+            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/railway/?src_page=containerize-nodejs-app-docker-production" rel="nofollow sponsored" class="cta-btn">Check Railway Pricing →</a></div>
             
             <div class="author-box">
     <div class="author-avatar">D</div>

@@ -148,7 +148,7 @@
 
         <div class="body-content">
             
-            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/vercel/" rel="nofollow sponsored" class="cta-btn">Check Vercel Pricing →</a></div>
+            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/vercel/?src_page=build-rest-api-nextjs-route-handlers" rel="nofollow sponsored" class="cta-btn">Check Vercel Pricing →</a></div>
             <p><em>When you buy through links on our site, we may earn a commission.</em></p>
 <h2 id="how-to-build-a-rest-api-with-next-js-route-handlers">How to Build a REST API with Next.js Route Handlers</h2>
 <p>If you’re building a Next.js application and need an API, you used to have two choices: spin up a separate Express server, or use the Pages Router’s API routes. With the App Router (stable since Next.js 14), there’s a cleaner option: <strong>Route Handlers</strong>. They let you define API endpoints directly inside your <code>app</code> directory, sharing the same file-based routing as your pages. No extra server, no boilerplate – just a <code>route.ts</code> file and you’re done.</p>
@@ -172,7 +172,7 @@
 <li><strong>Request/Response Web API</strong> – uses the standard <code>Request</code> and <code>Response</code> objects.</li>
 <li><strong>Dynamic routes</strong> – <code>[id]</code> folders for parameters.</li>
 <li><strong>Middleware</strong> – run logic before handlers (via <code>middleware.ts</code> in the project root).</li>
-<li><strong>Edge runtime</strong> – deploy to <a href="/go/vercel/" rel="nofollow sponsored">Vercel</a>’s edge network for low latency.</li>
+<li><strong>Edge runtime</strong> – deploy to <a href="/go/vercel/?src_page=build-rest-api-nextjs-route-handlers" rel="nofollow sponsored">Vercel</a>’s edge network for low latency.</li>
 <li><strong>Streaming</strong> – return <code>ReadableStream</code> for real-time data.</li>
 </ul>
 <p>Route Handlers are designed for full-stack Next.js apps where the API logic is tightly coupled with the frontend, but they can also serve as a standalone backend for mobile apps or third-party integrations.</p>
@@ -322,7 +322,7 @@
 <p>By default, Route Handlers run on the Node.js runtime. You can opt into the Edge runtime by exporting a <code>runtime</code> config:</p>
 <pre><code>export const runtime = "edge"; // or "nodejs"
 <p></code></pre></p>
-<p>Edge runtime is faster (deploys to <a href="https://vercel.com/?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>’s edge network) but has constraints: no <code>Buffer</code>, no <code>process.env</code> at runtime (use <code>process.env</code> at build time or <code>NextRequest</code>’s <code>geo</code> and <code>ip</code>), and limited Node.js APIs. For most CRUD APIs, Node.js runtime is fine. Use Edge when you need global low latency for read-heavy endpoints.</p>
+<p>Edge runtime is faster (deploys to <a href="https://vercel.com/pricing?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>’s edge network) but has constraints: no <code>Buffer</code>, no <code>process.env</code> at runtime (use <code>process.env</code> at build time or <code>NextRequest</code>’s <code>geo</code> and <code>ip</code>), and limited Node.js APIs. For most CRUD APIs, Node.js runtime is fine. Use Edge when you need global low latency for read-heavy endpoints.</p>
 <hr>
 <h2 id="comparison-route-handlers-vs-other-api-approaches">Comparison: Route Handlers vs Other API Approaches</h2>
 <div class="table-wrap"><table class="price-table">
@@ -336,8 +336,8 @@
 <tr><td><strong>Typed request/response</strong></td><td>Web API (Request/Response)</td><td>Express req/res</td><td>IncomingMessage/ServerResponse</td></tr>
 <tr><td><strong>Authentication libraries</strong></td><td>NextAuth.js, Clerk, custom</td><td>Passport, JWT</td><td>NextAuth.js, custom</td></tr>
 <tr><td><strong>Learning curve</strong></td><td>Medium (App Router)</td><td>Low</td><td>Medium (Pages Router)</td></tr>
-<tr><td><strong>Hosting options</strong></td><td><a href="https://vercel.com/?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>, Netlify, self-hosted</td><td>Any Node.js host</td><td>Same as Route Handlers</td></tr>
-<tr><td><strong>Pricing (free tier limits)</strong></td><td><a href="https://vercel.com/?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>: 100k requests/month, 100GB bandwidth; Netlify: 125k requests/month</td><td>Self-hosted: server cost</td><td>Same as Route Handlers</td></tr>
+<tr><td><strong>Hosting options</strong></td><td><a href="https://vercel.com/pricing?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>, Netlify, self-hosted</td><td>Any Node.js host</td><td>Same as Route Handlers</td></tr>
+<tr><td><strong>Pricing (free tier limits)</strong></td><td><a href="https://vercel.com/pricing?ref=revenueclaw" rel="nofollow sponsored">Vercel</a>: 100k requests/month, 100GB bandwidth; Netlify: 125k requests/month</td><td>Self-hosted: server cost</td><td>Same as Route Handlers</td></tr>
 </tbody>
 </table></div>
 <p><strong>Verdict on the table:</strong> Route Handlers are the most integrated option for full-stack Next.js apps. They share the same routing, middleware, and deployment as your frontend. Express.js is better if you want a separate backend that can be scaled independently. Pages Router API routes are legacy but still work – just less flexible.</p>
@@ -396,7 +396,7 @@
 <p>Yes. Prisma works in the Node.js runtime. Just import your Prisma client in route handlers and use it as usual. For Edge runtime, use Prisma Accelerate or a serverless-compatible driver.</p>
 <h3 id="4-how-do-i-read-query-parameters">4. How do I read query parameters?</h3>
 <p>Use `</p>
-            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/vercel/" rel="nofollow sponsored" class="cta-btn">Check Vercel Pricing →</a></div>
+            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/vercel/?src_page=build-rest-api-nextjs-route-handlers" rel="nofollow sponsored" class="cta-btn">Check Vercel Pricing →</a></div>
             
             <div class="author-box">
     <div class="author-avatar">D</div>

@@ -30,13 +30,9 @@ const MERCHANTS = {
   },
   "digitalocean": {
     "k": "subId2",
-    "u": "https://www.digitalocean.com/?refcode=revenueclaw&subId1=devtoolrank"
+    "u": "https://www.digitalocean.com/pricing?refcode=revenueclaw&subId1=devtoolrank"
   },
   "domain-com": {
-    "k": "subId2",
-    "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank"
-  },
-  "domain.com": {
     "k": "subId2",
     "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank"
   },
@@ -98,7 +94,7 @@ const MERCHANTS = {
   },
   "railway": {
     "k": "subId2",
-    "u": "https://railway.app/?referral=revenueclaw&subId1=devtoolrank"
+    "u": "https://railway.com/pricing?referral=revenueclaw&subId1=devtoolrank"
   },
   "resend": {
     "k": "subId2",
@@ -122,7 +118,7 @@ const MERCHANTS = {
   },
   "supabase": {
     "k": "subId2",
-    "u": "https://supabase.com/?ref=revenueclaw&subId1=devtoolrank"
+    "u": "https://supabase.com/pricing?ref=revenueclaw&subId1=devtoolrank"
   },
   "surfshark": {
     "k": "sid2",
@@ -130,7 +126,7 @@ const MERCHANTS = {
   },
   "vercel": {
     "k": "subId2",
-    "u": "https://vercel.com/?ref=revenueclaw&subId1=devtoolrank"
+    "u": "https://vercel.com/pricing?ref=revenueclaw&subId1=devtoolrank"
   },
   "wondershare-filmora": {
     "k": "sid2",

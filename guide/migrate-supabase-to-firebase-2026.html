@@ -169,7 +169,7 @@
 
         <div class="body-content">
             
-            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/supabase/" rel="nofollow sponsored" class="cta-btn">Check Supabase Pricing →</a></div>
+            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/supabase/?src_page=migrate-supabase-to-firebase-2026" rel="nofollow sponsored" class="cta-btn">Check Supabase Pricing →</a></div>
             <p><em>When you buy through links on our site, we may earn a commission.</em></p>
 <div class="rc-calc" id="rcalc-guide-migrate-supabase-to-firebase-2026" style="border:1px solid #e2e8f0;border-radius:10px;padding:18px 20px;margin:24px 0;max-width:520px;background:#f8fafc">
 <h3 style="margin-top:0">Monthly Bill Estimator</h3>
@@ -217,8 +217,8 @@ if(!m.value||m.value.indexOf('@')<1){n.textContent='enter a valid email';return;
 fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'email='+encodeURIComponent(m.value)+'&site=devtoolrank'})
 .then(function(r){return r.json();}).then(function(j){n.textContent=j&&j.success?'✅ breakdown + alerts on the way — check your inbox':'⚠ '+((j&&j.message)||'try again');}).catch(function(){n.textContent='⚠ network error';});});});})();
 </script></div>
-<h2 id="migrating-from-supabase-to-firebase-in-2027-the-step-by-step-switch-guide">Migrating from <a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> to Firebase in 2027: The Step-by-Step Switch Guide</h2>
-<p>Almost every migration post you'll read goes the other direction. Firebase to <a href="/go/supabase/" rel="nofollow sponsored">Supabase</a> is the popular move — people get tired of per-read billing, they want SQL, they want their data in a Postgres dump they can actually read. So if you're going <a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> → Firebase, you probably have a specific reason. Maybe you're shipping a React Native app and want Firestore's offline cache without writing it yourself. Maybe your company just signed a Google Cloud agreement and Firebase is the path of least resistance. Maybe you inherited a <a href="https://supabase.com/?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> project and your team already knows Firebase cold.</p>
+<h2 id="migrating-from-supabase-to-firebase-in-2027-the-step-by-step-switch-guide">Migrating from <a href="https://supabase.com/pricing?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> to Firebase in 2027: The Step-by-Step Switch Guide</h2>
+<p>Almost every migration post you'll read goes the other direction. Firebase to <a href="/go/supabase/?src_page=migrate-supabase-to-firebase-2026" rel="nofollow sponsored">Supabase</a> is the popular move — people get tired of per-read billing, they want SQL, they want their data in a Postgres dump they can actually read. So if you're going <a href="https://supabase.com/pricing?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> → Firebase, you probably have a specific reason. Maybe you're shipping a React Native app and want Firestore's offline cache without writing it yourself. Maybe your company just signed a Google Cloud agreement and Firebase is the path of least resistance. Maybe you inherited a <a href="https://supabase.com/pricing?ref=revenueclaw" rel="nofollow sponsored">Supabase</a> project and your team already knows Firebase cold.</p>
 <p>Before the walkthrough, read our full <a href="/comparison/supabase-vs-firebase-backend-as-service-should-choose/" rel="nofollow sponsored">Supabase vs Firebase comparison</a> for the head-to-head that motivates this switch.</p>
 <p>Those are all legitimate reasons. This guide assumes you have one, and it walks through the migration in the order you should actually do it — with the parts that will break, the parts that cost money, and the parts where you should stop and reconsider.</p>
 <p>One thing before we start: this migration is harder than the reverse. Postgres to Firestore means giving up joins, transactions across collections, and SQL constraints. You're not just moving hosting providers. You're changing your data model. Budget a week for a small app, and don't trust anyone who says it's a weekend job.</p>
@@ -229,7 +229,7 @@ fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Co
 <p><strong>Storage.</strong> Supabase Storage sits on S3 with signed URLs. Firebase Storage sits on Google Cloud Storage with security rules. Both fine. The migration is mechanical, but the URL format changes, so every hardcoded image URL in your app or database has to be rewritten.</p>
 <p><strong>Realtime.</strong> This is where Firebase is genuinely better and it's not close. Firestore's <code>onSnapshot</code> listeners handle reconnection, offline queuing, and conflict resolution out of the box. Supabase Realtime is good, but you often end up writing the client-side reconciliation yourself.</p>
 <p><strong>Functions.</strong> Supabase Edge Functions are Deno. Firebase Cloud Functions are Node (and there's a Python runtime now). If you have 15 edge functions, this is a rewrite, not a port.</p>
-<p><strong>Hosting.</strong> Supabase doesn't host your frontend. Firebase Hosting does, with a global CDN and preview channels per PR. If you were on <a href="/go/vercel/" rel="nofollow sponsored">Vercel</a> plus Supabase, you can consolidate to one vendor here. That's a genuine simplification.</p>
+<p><strong>Hosting.</strong> Supabase doesn't host your frontend. Firebase Hosting does, with a global CDN and preview channels per PR. If you were on <a href="/go/vercel/?src_page=migrate-supabase-to-firebase-2026" rel="nofollow sponsored">Vercel</a> plus Supabase, you can consolidate to one vendor here. That's a genuine simplification.</p>
 <h2 id="the-migration-step-by-step">The migration, step by step</h2>
 <h3 id="step-1-audit-what-you-actually-use">Step 1: Audit what you actually use</h3>
 <p>Also check your Supabase dashboard's usage graphs. If you're on Pro and nowhere near the 8 GB database or 100 GB bandwidth limits, you're on a flat $25/month with no surprises. That's a hard thing to walk away from, and it's worth writing down what you're gaining before you give it up.</p>
@@ -283,7 +283,7 @@ fetch('https://chipradar.io/api/affiliate/subscribe',{method:'POST',headers:{'Co
 <h2 id="verdict">Verdict</h2>
 <p>Supabase for predictable flat pricing and real Postgres; Firebase for deep Google-ecosystem integration — migrate only if your usage pattern is flat or you're bought into Google's SDKs.</p>
 <p>Check current Supabase pricing (Pro is $25/mo flat) and your current Blaze bill before you commit to either direction.</p>
-            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/supabase/" rel="nofollow sponsored" class="cta-btn">Check Supabase Pricing →</a></div>
+            <div class="affiliate-cta"><p>Ready to compare pricing?</p><a href="/go/supabase/?src_page=migrate-supabase-to-firebase-2026" rel="nofollow sponsored" class="cta-btn">Check Supabase Pricing →</a></div>
             
             <div class="author-box">
     <div class="author-avatar">D</div>

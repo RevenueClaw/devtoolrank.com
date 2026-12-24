@@ -37,6 +37,11 @@
 /tutorial/bfcec1c56585.html /tutorial/set-up-cicd-github-actions-15-minutes.html 301
 /tutorial/f099404d81c9.html /tutorial/build-rest-api-nextjs-route-handlers.html 301
 
+# 2026-12-24: evergreen 2027 hub (old Black-Friday URL 301 -> new hub; keep SEO equity)
+/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s /best_of/developer-deals-lifetime-licenses-2027-hub 301
+/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s/ /best_of/developer-deals-lifetime-licenses-2027-hub 301
+/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s.html /best_of/developer-deals-lifetime-licenses-2027-hub.html 301
+
 # BEGIN GENERATED /go REDIRECTS
 /go/adguard-vpn https://adguard.sjv.io/c/7203256/3824000/49891?subId1=devtoolrank&subId2=adguardvpn 302
 /go/adguard-vpn/ https://adguard.sjv.io/c/7203256/3824000/49891?subId1=devtoolrank&subId2=adguardvpn 302
@@ -50,6 +55,8 @@
 /go/cursor/ https://www.cursor.com/?subId1=devtoolrank&subId2=cursor 302
 /go/dbeaver https://dbeaver.io/?subId1=devtoolrank&subId2=dbeaver 302
 /go/dbeaver/ https://dbeaver.io/?subId1=devtoolrank&subId2=dbeaver 302
+/go/digitalocean https://www.digitalocean.com/pricing?refcode=revenueclaw&subId1=devtoolrank&subId2=digitalocean 302
+/go/digitalocean/ https://www.digitalocean.com/pricing?refcode=revenueclaw&subId1=devtoolrank&subId2=digitalocean 302
 /go/domain-com https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank&subId2=domaincom 302
 /go/domain-com/ https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank&subId2=domaincom 302
 /go/expressvpn https://go.expressvpn.com/c/7203256/1330033/16063?subId1=devtoolrank&subId2=expressvpn 302
@@ -60,6 +67,12 @@
 /go/icevpn/ https://iceprivacyltd.pxf.io/c/7203256/3741732/47094?subId1=devtoolrank&subId2=icevpn 302
 /go/inmotionpowershared https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=devtoolrank&subId2=inmotionpowershared 302
 /go/inmotionpowershared/ https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=devtoolrank&subId2=inmotionpowershared 302
+/go/intego https://www.tkqlhce.com/click-101934434-15733644?sid1=devtoolrank&sid2=intego 302
+/go/intego/ https://www.tkqlhce.com/click-101934434-15733644?sid1=devtoolrank&sid2=intego 302
+/go/kinsta https://kinsta.com/?kaid=DHTFODRGYGSO&subId1=devtoolrank&subId2=kinsta 302
+/go/kinsta/ https://kinsta.com/?kaid=DHTFODRGYGSO&subId1=devtoolrank&subId2=kinsta 302
+/go/linode https://www.linode.com/?r=revenueclaw&subId1=devtoolrank&subId2=linode 302
+/go/linode/ https://www.linode.com/?r=revenueclaw&subId1=devtoolrank&subId2=linode 302
 /go/linodeakamai https://www.linode.com/?r=revenueclaw&subId1=devtoolrank&subId2=linodeakamai 302
 /go/linodeakamai/ https://www.linode.com/?r=revenueclaw&subId1=devtoolrank&subId2=linodeakamai 302
 /go/namecheap-stellar https://namecheap.pxf.io/c/7203256/386170/5618?subId1=devtoolrank&subId2=namecheapstellar 302
@@ -74,8 +87,8 @@
 /go/norton-vpn/ https://www.norton.com/vpn?subId1=devtoolrank&subId2=nortonvpn 302
 /go/orionvpn https://orionvpn.pxf.io/c/7203256/3941551/54348?subId1=devtoolrank&subId2=orionvpn 302
 /go/orionvpn/ https://orionvpn.pxf.io/c/7203256/3941551/54348?subId1=devtoolrank&subId2=orionvpn 302
-/go/railway https://railway.app/?referral=revenueclaw&subId1=devtoolrank&subId2=railway 302
-/go/railway/ https://railway.app/?referral=revenueclaw&subId1=devtoolrank&subId2=railway 302
+/go/railway https://railway.com/pricing?referral=revenueclaw&subId1=devtoolrank&subId2=railway 302
+/go/railway/ https://railway.com/pricing?referral=revenueclaw&subId1=devtoolrank&subId2=railway 302
 /go/resend https://resend.com/?subId1=devtoolrank&subId2=resend 302
 /go/resend/ https://resend.com/?subId1=devtoolrank&subId2=resend 302
 /go/sentry https://sentry.io/?ref=revenueclaw&subId1=devtoolrank&subId2=sentry 302
@@ -86,27 +99,12 @@
 /go/sitegroundgogeek/ https://www.siteground.com/index.htm?afcode=fe3e691fb28a93af4528bdd80f1ef69c&subId1=devtoolrank&subId2=sitegroundgogeek 302
 /go/stacksocial https://stacksocial.sjv.io/c/7203256/1168624/14766?subId1=devtoolrank&subId2=stacksocial 302
 /go/stacksocial/ https://stacksocial.sjv.io/c/7203256/1168624/14766?subId1=devtoolrank&subId2=stacksocial 302
-/go/supabase https://supabase.com/?ref=revenueclaw&subId1=devtoolrank&subId2=supabase 302
-/go/supabase/ https://supabase.com/?ref=revenueclaw&subId1=devtoolrank&subId2=supabase 302
+/go/supabase https://supabase.com/pricing?ref=revenueclaw&subId1=devtoolrank&subId2=supabase 302
+/go/supabase/ https://supabase.com/pricing?ref=revenueclaw&subId1=devtoolrank&subId2=supabase 302
 /go/surfshark https://www.jdoqocy.com/click-101934434-17288954-1778534092000?sid1=devtoolrank&sid2=surfshark 302
 /go/surfshark/ https://www.jdoqocy.com/click-101934434-17288954-1778534092000?sid1=devtoolrank&sid2=surfshark 302
-/go/vercel https://vercel.com/?ref=revenueclaw&subId1=devtoolrank&subId2=vercel 302
-/go/vercel/ https://vercel.com/?ref=revenueclaw&subId1=devtoolrank&subId2=vercel 302
+/go/vercel https://vercel.com/pricing?ref=revenueclaw&subId1=devtoolrank&subId2=vercel 302
+/go/vercel/ https://vercel.com/pricing?ref=revenueclaw&subId1=devtoolrank&subId2=vercel 302
 /go/wondershare-filmora https://www.kqzyfj.com/click-101934434-11245643?sid1=devtoolrank&sid2=wondersharefilmora 302
 /go/wondershare-filmora/ https://www.kqzyfj.com/click-101934434-11245643?sid1=devtoolrank&sid2=wondersharefilmora 302
-/go/digitalocean https://www.digitalocean.com/?refcode=revenueclaw&subId1=devtoolrank&subId2=digitalocean 302
-/go/digitalocean/ https://www.digitalocean.com/?refcode=revenueclaw&subId1=devtoolrank&subId2=digitalocean 302
-/go/linode https://www.linode.com/?r=revenueclaw&subId1=devtoolrank&subId2=linode 302
-/go/linode/ https://www.linode.com/?r=revenueclaw&subId1=devtoolrank&subId2=linode 302
-/go/kinsta https://kinsta.com/?kaid=DHTFODRGYGSO&subId1=devtoolrank&subId2=kinsta 302
-/go/kinsta/ https://kinsta.com/?kaid=DHTFODRGYGSO&subId1=devtoolrank&subId2=kinsta 302
-/go/domain.com https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank&subId2=domaincom 302
-/go/domain.com/ https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank&subId2=domaincom 302
-/go/intego https://www.tkqlhce.com/click-101934434-15733644?sid1=devtoolrank&sid2=intego 302
-/go/intego/ https://www.tkqlhce.com/click-101934434-15733644?sid1=devtoolrank&sid2=intego 302
 # END GENERATED /go REDIRECTS
-
-# 2026-12-24: evergreen 2027 hub (old Black-Friday URL 301 -> new hub; keep SEO equity)
-/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s /best_of/developer-deals-lifetime-licenses-2027-hub 301
-/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s/ /best_of/developer-deals-lifetime-licenses-2027-hub 301
-/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s.html /best_of/developer-deals-lifetime-licenses-2027-hub.html 301
