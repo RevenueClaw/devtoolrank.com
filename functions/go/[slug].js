@@ -28,6 +28,10 @@ const MERCHANTS = {
     "k": "subId2",
     "u": "https://dbeaver.io/?subId1=devtoolrank"
   },
+  "digitalocean": {
+    "k": "subId2",
+    "u": "https://www.digitalocean.com/?refcode=revenueclaw&subId1=devtoolrank"
+  },
   "domain-com": {
     "k": "subId2",
     "u": "https://domain.mno8.net/c/7203256/577846/9560?subId1=devtoolrank"
@@ -47,6 +51,14 @@ const MERCHANTS = {
   "inmotionpowershared": {
     "k": "subId2",
     "u": "https://partners.inmotionhosting.com/c/7203256/260033/4222?p_prod=any&subId1=devtoolrank"
+  },
+  "kinsta": {
+    "k": "subId2",
+    "u": "https://kinsta.com/?kaid=DHTFODRGYGSO&subId1=devtoolrank"
+  },
+  "linode": {
+    "k": "subId2",
+    "u": "https://www.linode.com/?r=revenueclaw&subId1=devtoolrank"
   },
   "linodeakamai": {
     "k": "subId2",
