@@ -7,6 +7,64 @@
   "language": "en-US",
   "items": [
     {
+      "id": "https://devtoolrank.com/comparison/nordvpn-vs-expressvpn",
+      "url": "https://devtoolrank.com/comparison/nordvpn-vs-expressvpn",
+      "title": "NordVPN vs ExpressVPN 2027: Protocol Performance vs Infrastructure Transparency",
+      "summary": "NordVPN vs ExpressVPN compared for 2027. WireGuard vs Lightway, RAM-only servers, egress costs, and which VPN actually fits your dev workflow.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "nordvpn vs expressvpn",
+        "expressvpn vs nordvpn",
+        "nordvpn vs expressvpn 2027",
+        "vpn comparison 2027",
+        "wireguard vs lightway",
+        "developer vpn"
+      ]
+    },
+    {
+      "id": "https://devtoolrank.com/comparison/nordvpn-vs-orionvpn",
+      "url": "https://devtoolrank.com/comparison/nordvpn-vs-orionvpn",
+      "title": "NordVPN vs OrionVPN 2027: Which VPN Deserves Your Subscription?",
+      "summary": "NordVPN vs OrionVPN 2027: Compare features, pricing, speed, and security to find the right VPN for your workflow. Honest, developer-focused analysis.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "nordvpn vs orionvpn",
+        "orionvpn vs nordvpn",
+        "nordvpn vs orionvpn 2027",
+        "vpn comparison 2027",
+        "best vpn for developers"
+      ]
+    },
+    {
+      "id": "https://devtoolrank.com/comparison/nordvpn-vs-surfshark",
+      "url": "https://devtoolrank.com/comparison/nordvpn-vs-surfshark",
+      "title": "NordVPN vs Surfshark 2027: Which VPN Is Actually Worth Your Money?",
+      "summary": "NordVPN vs Surfshark 2027 compared on price, speed, security, streaming, and device limits. See which VPN wins for your use case.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "nordvpn vs surfshark",
+        "surfshark vs nordvpn",
+        "nordvpn vs surfshark 2027",
+        "best vpn 2027",
+        "vpn comparison"
+      ]
+    },
+    {
+      "id": "https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack",
+      "url": "https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack",
+      "title": "Cloudflare Workers Review 2026: Edge Computing for Full-Stack Apps",
+      "summary": "Cloudflare Workers review: V8 isolates, 0ms cold starts, and Workers Paid at $5/mo. We break down pricing traps, CPU limits, and when to choose Workers over Lambda.",
+      "date_published": "2026-12-28T00:00:00Z",
+      "tags": [
+        "cloudflare workers review",
+        "edge computing platform",
+        "serverless review",
+        "cloudflare workers pricing",
+        "workers vs lambda",
+        "edge functions"
+      ]
+    },
+    {
       "id": "https://devtoolrank.com/comparison/docker-vs-podman-vs-colima-best-container-runtime-devs",
       "url": "https://devtoolrank.com/comparison/docker-vs-podman-vs-colima-best-container-runtime-devs",
       "title": "Docker vs Podman vs Colima: Best Container Runtime for Devs in 2026",
@@ -20,49 +78,6 @@
         "podman desktop",
         "colima mac",
         "container development"
-      ]
-    },
-    {
-      "id": "https://devtoolrank.com/comparison/nordvpn-vs-expressvpn",
-      "url": "https://devtoolrank.com/comparison/nordvpn-vs-expressvpn",
-      "title": "NordVPN vs ExpressVPN 2027: Which VPN Actually Deserves Your Money?",
-      "summary": "NordVPN vs ExpressVPN in 2027: we compare speed, pricing, security audits, streaming, and server networks to help you pick the right VPN for your workflow.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "nordvpn vs expressvpn",
-        "expressvpn vs nordvpn",
-        "nordvpn vs expressvpn 2027",
-        "2027 comparison",
-        "best vpn 2027",
-        "vpn comparison"
-      ]
-    },
-    {
-      "id": "https://devtoolrank.com/comparison/nordvpn-vs-orionvpn",
-      "url": "https://devtoolrank.com/comparison/nordvpn-vs-orionvpn",
-      "title": "NordVPN vs OrionVPN 2027: A Developer's Honest Comparison",
-      "summary": "NordVPN vs OrionVPN compared for developers in 2027. Real pricing, protocols, CLI support, and honest pros and cons. Find out which VPN actually fits your workflow.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "nordvpn vs orionvpn",
-        "orionvpn vs nordvpn",
-        "nordvpn vs orionvpn 2027",
-        "vpn comparison 2027",
-        "developer vpn"
-      ]
-    },
-    {
-      "id": "https://devtoolrank.com/comparison/nordvpn-vs-surfshark",
-      "url": "https://devtoolrank.com/comparison/nordvpn-vs-surfshark",
-      "title": "NordVPN vs Surfshark 2027: Which VPN Deserves Your Money?",
-      "summary": "NordVPN vs Surfshark compared for 2027: pricing, speed, security audits, device limits, and streaming. We pick a winner for developers and power users.",
-      "date_published": "2026-12-21T00:00:00Z",
-      "tags": [
-        "nordvpn vs surfshark",
-        "surfshark vs nordvpn",
-        "nordvpn vs surfshark 2027",
-        "vpn comparison 2027",
-        "best vpn for developers"
       ]
     },
     {
@@ -989,7 +1004,7 @@
     {
       "id": "https://devtoolrank.com/review/black-friday-domain-server-deals-2026-namecheap-discount",
       "url": "https://devtoolrank.com/review/black-friday-domain-server-deals-2026-namecheap-discount",
-      "title": "Black Friday Domain and Server Deals 2027: Namecheap Discount Patterns Explained",
+      "title": "Black Friday Domain and Server Deals 2026: Namecheap Discount Patterns Explained",
       "summary": "A data-backed look at Namecheap's Black Friday 2026 domain and VPS discounts, where the real savings hide, and when the renewal price bites you.",
       "date_published": "2026-11-12T00:00:00Z",
       "tags": [
@@ -1002,9 +1017,9 @@
       ]
     },
     {
-      "id": "https://devtoolrank.com/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s",
-      "url": "https://devtoolrank.com/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s",
-      "title": "Year-End Developer Deals 2027 \u2192 2027: Hosting, Domains, and Tools That Still Hold Value",
+      "id": "https://devtoolrank.com/best_of/developer-deals-lifetime-licenses-2027-hub",
+      "url": "https://devtoolrank.com/best_of/developer-deals-lifetime-licenses-2027-hub",
+      "title": "2027 Developer Deals & Lifetime Licenses Hub: Hosting, Domains, and Tools That Still Hold Value",
       "summary": "A year-end developer deals check that skips the expired sale countdowns. Hosting credits, domain promos, and dev tools actually worth grabbing before 2027 \u2014 with renewal traps exposed.",
       "date_published": "2026-11-11T00:00:00Z",
       "tags": [
@@ -1318,20 +1333,6 @@
         "ci/cd comparison",
         "buildkite vs github actions",
         "gitlab ci vs circleci"
-      ]
-    },
-    {
-      "id": "https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack",
-      "url": "https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack",
-      "title": "Cloudflare Workers Review 2027: Edge Computing for Full-Stack Apps",
-      "summary": "Honest Cloudflare Workers review for 2027. Compare pricing, performance, and features against AWS Lambda and Vercel. Find out if edge computing is right for your stack.",
-      "date_published": "2026-09-14T00:00:00Z",
-      "tags": [
-        "cloudflare workers review",
-        "edge computing platform",
-        "serverless review",
-        "cloudflare workers pricing",
-        "workers vs lambda"
       ]
     },
     {
