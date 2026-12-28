@@ -5,7 +5,14 @@
     <link>https://devtoolrank.com/</link>
     <atom:link href='https://devtoolrank.com/feed.xml' rel='self' type='application/rss+xml' xmlns:atom='http://www.w3.org/2005/Atom'/>
     <description>Ranked and reviewed tools for developers who ship</description>
-    <lastBuildDate>Mon, 21 Dec 2026 07:30:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:07:37 +0000</lastBuildDate>
+    <item>
+      <title>Cloudflare Workers Review 2026: Edge Computing for Full-Stack Apps</title>
+      <link>https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack</link>
+      <guid isPermaLink='true'>https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack</guid>
+      <description>Cloudflare Workers review: V8 isolates, 0ms cold starts, and Workers Paid at $5/mo. We break down pricing traps, CPU limits, and when to choose Workers over Lambda.</description>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Docker vs Podman vs Colima: Best Container Runtime for Devs in 2026</title>
       <link>https://devtoolrank.com/comparison/docker-vs-podman-vs-colima-best-container-runtime-devs</link>
@@ -469,16 +476,16 @@
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Black Friday Domain and Server Deals 2027: Namecheap Discount Patterns Explained</title>
+      <title>Black Friday Domain and Server Deals 2026: Namecheap Discount Patterns Explained</title>
       <link>https://devtoolrank.com/review/black-friday-domain-server-deals-2026-namecheap-discount</link>
       <guid isPermaLink='true'>https://devtoolrank.com/review/black-friday-domain-server-deals-2026-namecheap-discount</guid>
       <description>A data-backed look at Namecheap's Black Friday 2026 domain and VPS discounts, where the real savings hide, and when the renewal price bites you.</description>
       <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Year-End Developer Deals 2027 → 2027: Hosting, Domains, and Tools That Still Hold Value</title>
-      <link>https://devtoolrank.com/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s</link>
-      <guid isPermaLink='true'>https://devtoolrank.com/best_of/black-friday-2026-developer-deals-hosting-domains-tools-s</guid>
+      <title>2027 Developer Deals &amp; Lifetime Licenses Hub: Hosting, Domains, and Tools That Still Hold Value</title>
+      <link>https://devtoolrank.com/best_of/developer-deals-lifetime-licenses-2027-hub</link>
+      <guid isPermaLink='true'>https://devtoolrank.com/best_of/developer-deals-lifetime-licenses-2027-hub</guid>
       <description>A year-end developer deals check that skips the expired sale countdowns. Hosting credits, domain promos, and dev tools actually worth grabbing before 2027 — with renewal traps exposed.</description>
       <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
     </item>
@@ -627,13 +634,6 @@
       <link>https://devtoolrank.com/best_of/10-best-github-actions-cicd-alternatives</link>
       <guid isPermaLink='true'>https://devtoolrank.com/best_of/10-best-github-actions-cicd-alternatives</guid>
       <description>The 10 best GitHub Actions and CI/CD alternatives in 2027, from self-hosted GitLab CI to managed pipelines, compared on pricing, pros, and cons.</description>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cloudflare Workers Review 2027: Edge Computing for Full-Stack Apps</title>
-      <link>https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack</link>
-      <guid isPermaLink='true'>https://devtoolrank.com/review/cloudflare-workers-review-2026-edge-computing-full-stack</guid>
-      <description>Honest Cloudflare Workers review for 2027. Compare pricing, performance, and features against AWS Lambda and Vercel. Find out if edge computing is right for your stack.</description>
       <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
